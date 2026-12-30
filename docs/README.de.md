@@ -8,6 +8,10 @@
 
 > **1.0 RC3 – Vorabversion zum Testen.** Plugin `0.9.9.3`, dokumentiertes Netzwerkprotokoll `18`. Die stabile Version 1.0 ist in Vorbereitung; ein Termin steht noch nicht fest. Die Mod-Oberfläche ist auf Russisch. Beide Spieler benötigen dieselbe DLL. Verfügbare Mod-Pakete stehen unter Releases; das Quellcode-ZIP des Repositorys ist kein Mod-Paket.
 
+## Entwickler
+
+[@huntspiree](https://github.com/huntspiree) · [@rostislav56565](https://github.com/rostislav56565)
+
 ## Installation und Start
 
 1. Beide Spieler benötigen Internet Cafe Simulator 2 für Windows (Steam), BepInEx 5 und denselben Mod-Build. Spiel schließen, Koop-Spielstände sichern und alte DLL aus dem plugins-Ordner entfernen.

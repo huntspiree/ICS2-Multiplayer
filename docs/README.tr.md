@@ -8,6 +8,10 @@
 
 > **1.0 RC3 — ön sürüm.** Eklenti: `0.9.9.3`, belgelenen ağ protokolü: `18`. Kararlı 1.0 sürümü hazırlanıyor; tarih duyurulmadı. Mod arayüzü şu anda Rusça. Her iki oyuncu aynı DLL'yi kullanmalı. İndirme paketi hazır olduğunda Releases bölümünde bulunur; deponun kaynak kodu ZIP'i mod paketi değildir.
 
+## Geliştiriciler
+
+[@huntspiree](https://github.com/huntspiree) · [@rostislav56565](https://github.com/rostislav56565)
+
 ## Gereksinimler ve kurulum
 
 - İki ayrı Windows/Steam Internet Cafe Simulator 2 kurulumu, BepInEx 5, aynı mod sürümü.

@@ -28,6 +28,10 @@
 > [!IMPORTANT]
 > **Current build: 1.0 RC3 (plugin 0.9.9.3), a pre-release candidate.** Stable 1.0 is coming; no release date is announced. This build is intended for testing. The mod's current interface is in Russian; the documentation is multilingual. Both players must use the exact same build. A downloadable package, when available, will be listed under [Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases). Do not download the repository's source-code ZIP expecting it to contain the mod.
 
+## Developers
+
+[@huntspiree](https://github.com/huntspiree) · [@rostislav56565](https://github.com/rostislav56565)
+
 ## About the mod
 
 Run an internet cafe together instead of playing alone. Build gaming PCs, manage customers, order hardware, prepare food, pay for upgrades and explore the city with a friend. One player can look after the cafe while the other goes shopping — everything happens in the same world, with one shared cash balance and persistent progress owned by the host.

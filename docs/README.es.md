@@ -8,6 +8,10 @@
 
 > **1.0 RC3 — versión preliminar de pruebas.** Plugin `0.9.9.3`, protocolo de red documentado `18`. La versión estable 1.0 está en preparación, sin fecha anunciada. El mod tiene interfaz en ruso. Ambos jugadores necesitan la misma DLL. Los paquetes disponibles estarán en Releases; el ZIP de código fuente del repositorio no es el instalador del mod.
 
+## Desarrolladores
+
+[@huntspiree](https://github.com/huntspiree) · [@rostislav56565](https://github.com/rostislav56565)
+
 ## Instalación y conexión
 
 1. Ambos jugadores necesitan Internet Cafe Simulator 2 para Windows (Steam), BepInEx 5 y la misma compilación del mod. Cierra el juego, haz una copia de las partidas cooperativas y retira la DLL anterior de plugins.

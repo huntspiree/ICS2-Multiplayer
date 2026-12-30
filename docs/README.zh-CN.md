@@ -8,6 +8,10 @@
 
 > **1.0 RC3 — 测试用预发布版本。** 插件版本 `0.9.9.3`，文档记录的网络协议版本 `18`。正式版 1.0 正在准备中，尚未公布日期。当前模组界面为俄语。双方必须使用相同 DLL。可下载的模组包将在 Releases 页面提供；仓库的源代码 ZIP 不是模组安装包。
 
+## 开发者
+
+[@huntspiree](https://github.com/huntspiree) · [@rostislav56565](https://github.com/rostislav56565)
+
 ## 安装和联机
 
 1. 两位玩家均需拥有 Windows（Steam）版游戏、BepInEx 5 和相同版本的模组。关闭游戏，备份联机存档，将旧 DLL 移出 plugins 文件夹。
