@@ -4,9 +4,11 @@
 
 **Mod cooperativo en línea para dos jugadores de Internet Cafe Simulator 2.** Dirige el mismo cibercafé con un amigo: monta ordenadores, atiende a los clientes, compra equipo, cocina y explora la ciudad. Los dos comparten una caja y un mundo cuyo progreso guarda el anfitrión.
 
-[Descargas / Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [Informar de un error](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) · [Notas de RC3](RELEASE_NOTES.md)
+[Descargas / Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [Informar de un error](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) · [Notas de 1.0](RELEASE_NOTES.md)
 
-> **1.0 RC3 — versión preliminar de pruebas.** Plugin `0.9.9.3`, protocolo de red documentado `18`. La versión estable 1.0 está en preparación, sin fecha anunciada. El mod tiene interfaz en ruso. Ambos jugadores necesitan la misma DLL. Los paquetes disponibles estarán en Releases; el ZIP de código fuente del repositorio no es el instalador del mod.
+> **1.0 · DLL 1.0.0 · UDP 27880** — Usad la misma versión en ambos equipos. Haced una copia de seguridad y empezad en una ranura vacía. Los controles del anfitrión pueden bloquearse al volver a entrar después de dormir.
+
+[**Descargar ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/raw/main/downloads/ICS2_Multiplayer_1.0.zip) · [Boosty](../BOOSTY.md)
 
 ## Desarrolladores
 
@@ -24,7 +26,7 @@
 
 ## Funciones
 
-RC3 incluye lógica de red para las siguientes mecánicas. Algunas acciones solo las ejecuta el anfitrión; no se han validado todos los escenarios.
+1.0 incluye lógica de red para las siguientes mecánicas. Algunas acciones solo las ejecuta el anfitrión; no se han validado todos los escenarios.
 
 ### Sala y jugadores
 - Conexión directa, puerto configurable, contraseña opcional, comprobación del protocolo, indicadores de conexión, latencia y número de jugadores; aviso de desconexión y un intento automático tras agotar el tiempo de espera.
@@ -86,7 +88,7 @@ Archivos `coop-1.save` a `coop-3.save`. Abrir una ranura ocupada actualiza `.sav
 
 Las notas del proyecto indican pruebas con dos procesos en un PC: compra simultánea del último ratón → un artículo y un débito de $152; cuatro Catch Up reaparecieron en sus lugares; al cortar la luz se bloquearon nuevas sesiones; tras dormir y reiniciar coincidieron día, dinero y 35 objetos; después coincidieron 37 objetos, $14.736 y 125 entradas de stock; tras 19 s de desconexión simulada el invitado volvió; carrera con final forzado → un único pago; cierre de sala → menú con cursor libre. Se usó E en compras y código de pruebas en la mayoría de los demás escenarios.
 
-Pendientes: sesiones largas con Porthole, retrasos, caída al transportar objetos, NPC/animales distantes, desembalaje manual de máquinas idénticas, final natural de carrera, puerta de casa tras nocaut, animaciones y audio. No se conoce el vínculo de errores de iluminación/descarga de Unity con el mod. F8 conserva el texto antiguo `RC3 / 17`. Sin emparejamiento Steam, salas de cuatro ni modo competitivo.
+Pendientes: sesiones largas con Porthole, retrasos, caída al transportar objetos, NPC/animales distantes, desembalaje manual de máquinas idénticas, final natural de carrera, puerta de casa tras nocaut, animaciones y audio. No se conoce el vínculo de errores de iluminación/descarga de Unity con el mod. Sin emparejamiento Steam, salas de cuatro ni modo competitivo.
 
 ## Ayuda y errores
 

@@ -4,9 +4,11 @@
 
 **Internet Cafe Simulator 2 için iki kişilik çevrimiçi eşli oyun modu.** Aynı internet kafeyi arkadaşınızla işletin: bilgisayarları kurun, müşterileri karşılayın, malzeme satın alın, yemek hazırlayın ve şehri keşfedin. Kasanız ve dünyanız ortak; ilerleme oda sahibinde saklanır.
 
-[İndir / Sürümler](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [Hata bildir](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) · [RC3 sürüm notları](RELEASE_NOTES.md)
+[İndir / Sürümler](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [Hata bildir](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) · [1.0 sürüm notları](RELEASE_NOTES.md)
 
-> **1.0 RC3 — ön sürüm.** Eklenti: `0.9.9.3`, belgelenen ağ protokolü: `18`. Kararlı 1.0 sürümü hazırlanıyor; tarih duyurulmadı. Mod arayüzü şu anda Rusça. Her iki oyuncu aynı DLL'yi kullanmalı. İndirme paketi hazır olduğunda Releases bölümünde bulunur; deponun kaynak kodu ZIP'i mod paketi değildir.
+> **1.0 · DLL 1.0.0 · UDP 27880** — İki oyuncu da aynı sürümü kurmalı. Kayıtları yedekleyip boş bir yuvada başlayın. Uyku ve yeniden bağlantı sonrası oda sahibinin kontrolleri kilitlenebilir.
+
+[**İndir ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/raw/main/downloads/ICS2_Multiplayer_1.0.zip) · [Boosty](../BOOSTY.md)
 
 ## Geliştiriciler
 
@@ -27,7 +29,7 @@ Varsayılan port: `27880/UDP`. Yerel ağda sahibin yerel IPv4'ünü, Porthole gi
 
 ## Özellikler
 
-Aşağıdaki mekaniklerde RC3 ağ mantığı bulunur; bazı işlemleri yalnız oda sahibi yürütür. Her senaryo test edilmiş değildir.
+Aşağıdaki mekaniklerde 1.0 ağ mantığı bulunur; bazı işlemleri yalnız oda sahibi yürütür. Her senaryo test edilmiş değildir.
 
 ### Oda ve oyuncular
 - Doğrudan bağlantı, isteğe bağlı şifre, özel UDP portu, protokol uyumluluk kontrolü, bağlantı/gecikme/oyuncu sayısı göstergeleri. Zaman aşımında bir otomatik yeniden bağlanma denemesi; oda kapatma ve misafirin menüye dönmesi.
@@ -89,7 +91,7 @@ Dosyalar `coop-1.save`–`coop-3.save`. Dolu yuva açıldığında `.save.bak` g
 
 Proje notlarına göre iki yerel oyun işlemiyle yapılan testlerde son farenin eşzamanlı alımı tek ürün ve $152 harcama, dört Catch Up makinesi yeniden girişte aynı konum, elektrik kesilince oturumların durması, uykudan sonra gün/para/35 eşya eşleşmesi, sonraki girişte 37 eşya/$14.736/125 stok kalemi, 19 saniyelik kopmadan sonra otomatik dönüş, zorlanan at yarışı bitişinde tek ödeme ve oda kapanışında menüye dönüş gözlendi. Satın alma testinde E girişi, diğer çoğu senaryoda test kodu kullanıldı.
 
-Uzun Porthole oturumları, gecikme, eşya taşırken kopma, uzak NPC ve hayvanlar, elle kutu açma/yerleştirme, doğal at yarışı bitişi, ev kapısı, animasyon ve ses hâlâ test ediliyor. Unity aydınlatma/nesne boşaltma hatalarının modla ilgisi bilinmiyor. F8'de eski `RC3 / 17` yazısı kalmıştır. Steam eşleştirmesi, dört kişi veya rekabet modu yoktur.
+Uzun Porthole oturumları, gecikme, eşya taşırken kopma, uzak NPC ve hayvanlar, elle kutu açma/yerleştirme, doğal at yarışı bitişi, ev kapısı, animasyon ve ses hâlâ test ediliyor. Unity aydınlatma/nesne boşaltma hatalarının modla ilgisi bilinmiyor. Steam eşleştirmesi, dört kişi veya rekabet modu yoktur.
 
 ## Sorun giderme ve hata bildirimi
 

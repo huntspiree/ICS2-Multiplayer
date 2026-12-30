@@ -1,41 +1,39 @@
-# ICS2 Multiplayer 1.0 RC3 — pre-release / предварительная версия
+# ICS2 Multiplayer 1.0
 
-**Plugin:** `0.9.9.3` · **Network protocol:** `18` (documented) · **Status:** release candidate, testing.
+[**Скачать ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/raw/main/downloads/ICS2_Multiplayer_1.0.zip) · [Русское руководство](README.ru.md) · [English guide](../README.md) · [Boosty](../BOOSTY.md)
 
-> These are notes for the supplied RC3 build, not a claim that a downloadable release is already published. Stable 1.0 has no announced date. Check [Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) for available builds.
+**Два игрока · Windows / Steam · BepInEx 5 · Плагин 1.0.0 · Протокол 19**
+
+Один игрок открывает кафе, второй подключается к нему. Вы делите кассу, обслуживаете клиентов и обустраиваете зал вместе. Сетевой мир сохраняется у хоста.
+
+## Что изменилось с RC3
+
+- Хост проверяет попадания битой и передаёт гостю позу упавшего NPC. Повторный контакт за один замах не наносит второй удар той же цели.
+- После резкой смены высоты клиент сбрасывает старый маршрут. Пауза хоста останавливает воспроизведение движения.
+- При переноске игра отслеживает конкретный предмет. Пока его несут, модель и коллайдеры этого экземпляра скрыты в мире.
+- Хост управляет движением курьера и моментом доставки. В лобби обновлены оформление и подпись версии в F8.
+
+## Первый запуск
+
+1. Оба игрока устанавливают 1.0. Старые версии, включая RC4, несовместимы. Закройте игру и сделайте копии папки `ICS2Multiplayer` и прежней DLL за пределами BepInEx.
+2. Установите BepInEx 5. Скопируйте папку `BepInEx` из ZIP в `windows_content` рядом с EXE игры. Оставьте одну копию `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`. Папка `Source` нужна только для сборки.
+3. Хост выбирает «Сетевая игра» → «Создать комнату», пустой слот, пароль и «Открыть комнату». Гость выбирает «Подключиться» и вводит IPv4 хоста, порт UDP (по умолчанию 27880) и пароль. Используйте доверенную сеть. Трафик не шифруется.
+4. Перед выходом положите предметы и сохранитесь совместным сном. Разрыв связи не сохраняет мир.
+
+## Известные проблемы
+
+После сна и повторного входа управление хоста может заблокироваться. Команда гостя для лифта требует проверки. После переподключения может измениться сетевой номер переносимого стула. В Unity наблюдались ошибки освещения и выгрузки сцены.
+
+Два экземпляра RC4 проверялись на одном ПК. В 1.0 сохранена игровая логика RC4. Релизную сборку проверили компиляцией и сверкой файлов без повторного запуска. Сессию двух игроков через Porthole пока не проверяли. Подробности в `TESTS_RU.txt` и `PORTHOLE_RU.txt` внутри ZIP.
 
 ## English
 
-The RC3 candidate implements two-player cooperative play with a host-managed world and shared economy. Network logic covers:
+Both players need **1.0.0**. Back up your co-op saves and old DLL, then merge the archive’s `BepInEx` folder into `windows_content`. Keep one copy of the plugin. Start in an empty slot on a trusted network. The host saves the shared world.
 
-- Direct IPv4/UDP connection, optional room password, player models, joint sleep, configurable friendly damage and collisions.
-- Shared balance, PC sessions, payments, reviews, food/game orders, shops, deliveries and furniture.
-- Management software, skill progression, hiring/staff, second cafe and in-game mining.
-- NPCs, animals, world time and weather, elevators, cooking, cleaning, home and selected quests.
-- Selected minigames, three co-op save slots and F8 diagnostics.
+Since RC3, this release improves bat hit detection, NPC falls, movement, item handling, courier timing and the lobby. Host controls may lock after sleep and rejoining. Guest elevator commands remain unconfirmed. RC4 gameplay was tested locally. The 1.0 build was compiled and checked without another playthrough. Two-player Porthole testing is pending.
 
-This is a feature overview, not a change-by-change comparison to an earlier release. [Full feature list, installation and recorded tests](../README.md).
+[Report a bug / Сообщить об ошибке](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) · [@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev)
 
-**Testing notes:** local two-process test records include a single debit for simultaneous last-item purchase, matching furniture after rejoin and restart, power interruption handling, a reconnect after simulated loss and single payout for a forced race finish. Some scenarios used test code. Remote long sessions, object handling on disconnect, natural race finish and visual/audio synchronization are still being tested.
+SHA-256 · `ICS2_Multiplayer_1.0.zip`
 
-**Install:** BepInEx 5 on both computers. Place one `ICS2Coop.dll` in `windows_content/BepInEx/plugins/ICS2Coop/`; close the game and back up co-op saves before upgrading. Use the same build on both PCs. Default port: `27880/UDP`. Current UI: Russian. The F8 RC3/17 label is outdated.
-
-**Build verification:** SHA-256 of the two identical DLLs provided for this documentation:
-
-```text
-895ddb764de6987bf6a93c31c28841273ab0e5539f90bb21bac8521a56a62daa
-```
-
-This hash describes the supplied RC3 DLL only. A different release package or later build may have a different hash.
-
-## Русский
-
-RC3 — кандидат в релиз для совместной игры вдвоём с общим миром и экономикой. В сборке реализована сетевая логика подключения, моделей игроков, совместного сна, кассы, посетителей, заказов, покупок, мебели, компьютеров, развития, персонала, NPC, животных, погоды, лифта, быта и отдельных мини-игр. Есть три сетевых слота и панель F8.
-
-Это обзор функций текущей сборки, а не полный список изменений относительно предыдущей версии. [Полное описание и установка](README.ru.md).
-
-**Тесты:** по заметкам проекта при локальном запуске двух процессов проверены некоторые покупки, совпадение мебели при повторном входе, сон и перезапуск, отключение света, имитация обрыва связи и принудительный финиш скачек. Часть сценариев запускалась тестовым кодом. Длительные сессии через Porthole и отдельные механики ещё проверяются.
-
-**Установка:** BepInEx 5 на обоих ПК, одна DLL по пути `windows_content/BepInEx/plugins/ICS2Coop/ICS2Coop.dll`. Перед обновлением закройте игру и сделайте резервную копию сетевых сохранений. Используйте одинаковую сборку, порт по умолчанию `27880/UDP`. Подпись RC3/17 в F8 устарела.
-
-[Сообщить об ошибке / Report a bug](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose).
+`8255de67de2b0e3435aea087f90ebe2b28467008dae71d1a3cd6238c1c7a211a`

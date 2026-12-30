@@ -4,9 +4,11 @@
 
 **Mod cooperativo online para dois jogadores de Internet Cafe Simulator 2.** Administre a mesma lan house com um amigo: monte PCs, atenda clientes, compre equipamentos, prepare pedidos e explore a cidade. Uma caixa compartilhada, um mundo e progresso salvo pelo anfitrião.
 
-[Downloads / Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [Relatar bug](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) · [Notas da RC3](RELEASE_NOTES.md)
+[Downloads / Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [Relatar bug](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) · [Notas da 1.0](RELEASE_NOTES.md)
 
-> **1.0 RC3 — versão de pré-lançamento para testes.** Plugin `0.9.9.3`, protocolo de rede documentado `18`. A versão estável 1.0 está em preparação, sem data anunciada. A interface do mod está em russo. Os dois jogadores precisam da mesma DLL. Quando houver pacote disponível, ele aparecerá em Releases; o ZIP do código-fonte do repositório não é o pacote do mod.
+> **1.0 · DLL 1.0.0 · UDP 27880** — Usem a mesma versão nos dois PCs. Façam backup e comecem em um slot vazio. Os controles do anfitrião podem travar ao reconectar após dormir.
+
+[**Baixar ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/raw/main/downloads/ICS2_Multiplayer_1.0.zip) · [Boosty](../BOOSTY.md)
 
 ## Desenvolvedores
 
@@ -24,7 +26,7 @@
 
 ## Funcionalidades
 
-RC3 inclui lógica de rede para as mecânicas a seguir. Algumas ações são executadas apenas pelo anfitrião; nem todos os cenários foram testados.
+1.0 inclui lógica de rede para as mecânicas a seguir. Algumas ações são executadas apenas pelo anfitrião; nem todos os cenários foram testados.
 
 ### Sala e jogadores
 - Conexão direta, porta configurável, senha opcional, verificação do protocolo, indicadores de conexão/ping/jogadores, aviso de perda de conexão e uma tentativa automática após timeout.
@@ -85,7 +87,7 @@ Arquivos `coop-1.save` a `coop-3.save`; abrir slot ocupado atualiza `.save.bak`;
 
 Segundo os registros do projeto, com dois processos locais: compra simultânea do último mouse → um item e débito de $152; quatro Catch Up mantiveram posições após retorno; falta de luz impediu novos usos; após dormir/reiniciar coincidiram dia, saldo e 35 itens; depois 37 itens, $14.736 e 125 posições de estoque; após 19 s de perda simulada houve reconexão; corrida com final forçado teve um pagamento; fechar sala retornou o convidado ao menu com cursor livre. Compras foram verificadas com E; demais cenários, em grande parte, com código de testes.
 
-Ainda em testes: sessões longas Porthole, latência, queda ao carregar itens, NPCs/animais distantes, desembalagem manual de máquinas idênticas, término natural da corrida, porta após nocaute, animações e áudio. A relação dos erros Unity de iluminação/descarregamento com o mod é desconhecida. F8 ainda mostra `RC3 / 17`. Sem matchmaking Steam, salas de quatro pessoas ou competição entre cafés.
+Ainda em testes: sessões longas Porthole, latência, queda ao carregar itens, NPCs/animais distantes, desembalagem manual de máquinas idênticas, término natural da corrida, porta após nocaute, animações e áudio. A relação dos erros Unity de iluminação/descarregamento com o mod é desconhecida. Sem matchmaking Steam, salas de quatro pessoas ou competição entre cafés.
 
 ## Suporte e bugs
 

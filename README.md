@@ -6,11 +6,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases"><img alt="Release candidate 1.0 RC3" src="https://img.shields.io/badge/status-1.0%20RC3-orange"></a>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases"><img alt="Release 1.0" src="https://img.shields.io/badge/status-1.0-green"></a>
   <img alt="Players: 2" src="https://img.shields.io/badge/co--op-2%20players-2ea44f">
   <img alt="Windows" src="https://img.shields.io/badge/platform-Windows-0078D4">
   <img alt="BepInEx 5" src="https://img.shields.io/badge/loader-BepInEx%205-6f42c1">
-  <img alt="Plugin 0.9.9.3" src="https://img.shields.io/badge/plugin-0.9.9.3-blue">
+  <img alt="Plugin 1.0.0" src="https://img.shields.io/badge/plugin-1.0.0-blue">
 </p>
 
 <p align="center">
@@ -26,7 +26,9 @@
 </p>
 
 > [!IMPORTANT]
-> **Current build: 1.0 RC3 (plugin 0.9.9.3), a pre-release candidate.** Stable 1.0 is coming; no release date is announced. This build is intended for testing. The mod's current interface is in Russian; the documentation is multilingual. Both players must use the exact same build. A downloadable package, when available, will be listed under [Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases). Do not download the repository's source-code ZIP expecting it to contain the mod.
+> **1.0 · DLL 1.0.0 · UDP 27880** — Both players need the same version. Back up your co-op saves and start in an empty slot. Host controls may lock after sleep and rejoining. The mod UI is in Russian.
+
+[**Download ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/raw/main/downloads/ICS2_Multiplayer_1.0.zip) · [Boosty](BOOSTY.md)
 
 ## Developers
 
@@ -48,7 +50,7 @@ ICS2 Multiplayer is a community-made, AI-assisted (vibe-coded) modification, bui
 | Network | Direct IPv4, UDP; LAN or a shared virtual network such as Porthole |
 | Default port | `27880/UDP` |
 | Shared progress | Host's world, shared money, three independent co-op save slots |
-| Mod version | 1.0 RC3 / plugin `0.9.9.3` / protocol `18` |
+| Mod version | 1.0 / plugin `1.0.0` / protocol `19` |
 | Interface | Russian |
 | Documentation | English, Russian, Turkish, German, Spanish, Brazilian Portuguese, Simplified Chinese |
 
@@ -58,7 +60,7 @@ ICS2 Multiplayer is a community-made, AI-assisted (vibe-coded) modification, bui
 
 - Both players need their own installed copy of Internet Cafe Simulator 2 for Windows and BepInEx 5 ([BepInEx releases](https://github.com/BepInEx/BepInEx/releases)).
 - Close the game. Back up the existing co-op saves before updating. Move any previous mod DLL **outside** the plugins directory.
-- Obtain the same mod build from [Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) when a package is available. If you have the standalone DLL, place it in the folder shown below. For an archive containing a `BepInEx` folder, merge it into the game directory.
+- Obtain the same mod build from [Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases). If you have the standalone DLL, place it in the folder shown below. For an archive containing a `BepInEx` folder, merge it into the game directory.
 - The expected layout (inside `windows_content`, next to the game executable) is:
 
 ```text
@@ -98,7 +100,7 @@ The mod does not set up Porthole or encrypt network traffic. Use a trusted netwo
 
 ## Features
 
-The following categories describe mechanisms with network logic in RC3. Some actions are host-authoritative; the guest sees their results. Implementation does not mean every scenario has been fully tested. See [testing status](#testing-status).
+The following categories describe mechanisms with network logic in 1.0. Some actions are host-authoritative; the guest sees their results. Implementation does not mean every scenario has been fully tested. See [testing status](#testing-status).
 
 ### Room and connection
 
@@ -203,9 +205,9 @@ The host has **three separate multiplayer save slots**. Start a new world, load 
 
 ## Testing status
 
-RC3 plugin `0.9.9.3` uses network protocol `18` according to the supplied build documentation. Some UI text still says `RC3 / 17`; use the same DLL on both computers, not that label.
+Plugin `1.0.0` uses protocol `19`. See the [1.0 test limitations](docs/RELEASE_NOTES.md#english) before playing.
 
-### Recorded local tests
+### Earlier local tests (pre-release builds)
 
 These observations come from the project's test notes, not independent tests run for this README. Two game processes ran on one computer using separate test profiles. Purchases in an intermediate build used actual **E** input with automated aiming; most other scenarios were triggered with test code calling game methods.
 
@@ -235,7 +237,7 @@ These observations come from the project's test notes, not independent tests run
 
 **Guest cannot connect:** confirm matching builds, host's correct IPv4, UDP port, room status and password. If using Porthole, confirm both players are in the same virtual network. Check that the host permits the game through their firewall on the trusted network.
 
-**Wrong version in F8:** the outdated RC3/17 label is a known display issue in this build. Both computers must use the same DLL.
+**Version mismatch:** remove old copies of the plugin and install the same 1.0 archive on both PCs.
 
 **Objects or balance become inconsistent:** avoid further transactions, save a diagnostic report and both logs. Preserve the host's save backups before attempting a rollback.
 
@@ -250,7 +252,7 @@ Use [GitHub Issues](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/ch
 
 ## Release notes
 
-Read the [RC3 release notes](docs/RELEASE_NOTES.md). The stable 1.0 release is planned; exact timing and final contents have not been confirmed.
+[Release notes for 1.0](docs/RELEASE_NOTES.md) · [Previous RC3 notes](docs/RC3.md)
 
 ## About this project
 

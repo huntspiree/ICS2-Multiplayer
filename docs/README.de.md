@@ -4,9 +4,11 @@
 
 **Ein Online-Koop-Mod für zwei Spieler in Internet Cafe Simulator 2.** Betreibt gemeinsam ein Internetcafé, baut PCs auf, bestellt Ausrüstung, bedient Gäste, kocht und erkundet die Stadt. Ihr teilt euch eine Kasse und dieselbe Welt; der Gastgeber speichert den Fortschritt.
 
-[Download / Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [Fehler melden](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) · [RC3-Release-Notizen](RELEASE_NOTES.md)
+[Download / Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [Fehler melden](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) · [1.0-Release-Notizen](RELEASE_NOTES.md)
 
-> **1.0 RC3 – Vorabversion zum Testen.** Plugin `0.9.9.3`, dokumentiertes Netzwerkprotokoll `18`. Die stabile Version 1.0 ist in Vorbereitung; ein Termin steht noch nicht fest. Die Mod-Oberfläche ist auf Russisch. Beide Spieler benötigen dieselbe DLL. Verfügbare Mod-Pakete stehen unter Releases; das Quellcode-ZIP des Repositorys ist kein Mod-Paket.
+> **1.0 · DLL 1.0.0 · UDP 27880** — Beide Spieler brauchen dieselbe Version. Sichert eure Spielstände und startet in einem leeren Slot. Nach dem Schlafen und erneutem Beitritt kann die Steuerung des Hosts blockieren.
+
+[**Herunterladen ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/raw/main/downloads/ICS2_Multiplayer_1.0.zip) · [Boosty](../BOOSTY.md)
 
 ## Entwickler
 
@@ -24,7 +26,7 @@
 
 ## Funktionen
 
-Für folgende Mechaniken enthält RC3 Netzwerklogik. Einzelne Aktionen führt nur der Host aus; nicht alle Szenarien sind vollständig getestet.
+Für folgende Mechaniken enthält 1.0 Netzwerklogik. Einzelne Aktionen führt nur der Host aus; nicht alle Szenarien sind vollständig getestet.
 
 ### Raum und Spieler
 - Direktverbindung, optionales Passwort, Port, Protokollprüfung, Verbindungs-/Ping-/Teilnehmeranzeige, Verbindungsverlustwarnung und ein automatischer Wiederverbindungsversuch.
@@ -84,7 +86,7 @@ Drei separate Koop-Slots beim Host; neue Welt, bestehende Welt oder eine getrenn
 
 Projektaufzeichnungen zu zwei lokalen Spielprozessen: letzter Maus-Kauf gleichzeitig → ein Gegenstand und $152 Abbuchung; vier gleiche Catch Up nach erneutem Eintritt an gleichen Orten; Stromausfall unterbrach Sitzungen; nach Schlaf/Neustart stimmten Tag, Geld und 35 Gegenstände überein; später 37 Gegenstände, $14.736 und 125 Warenpositionen; nach 19 Sekunden simuliertem Verbindungsverlust automatische Rückkehr; bei erzwungenem Rennende einmalige Auszahlung; beim Schließen freie Maus im Hauptmenü. Kaufprüfung mit E-Eingabe, sonst überwiegend Testcode.
 
-Noch in Prüfung: lange Porthole-Sitzungen, Lag, Verbindungsabbruch beim Tragen, entfernte NPCs/Tiere, manuelles Auspacken identischer Automaten, natürliches Rennende, Haustür nach K. o., Animation und Audio. Zusammenhang beobachteter Unity-Licht-/Objektfehler mit dem Mod ungeklärt. F8 zeigt noch `RC3 / 17`. Keine Steam-Spielersuche, Vier-Spieler-Räume oder Konkurrenzmodus.
+Noch in Prüfung: lange Porthole-Sitzungen, Lag, Verbindungsabbruch beim Tragen, entfernte NPCs/Tiere, manuelles Auspacken identischer Automaten, natürliches Rennende, Haustür nach K. o., Animation und Audio. Zusammenhang beobachteter Unity-Licht-/Objektfehler mit dem Mod ungeklärt. Keine Steam-Spielersuche, Vier-Spieler-Räume oder Konkurrenzmodus.
 
 ## Hilfe und Fehler
 
