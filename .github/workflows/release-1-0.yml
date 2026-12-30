@@ -1,0 +1,26 @@
+name: Publish ICS2 Multiplayer 1.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-1-0.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'huntspiree/ICS2-Multiplayer' && github.event.before == '4189e23e8fcd946ed317b22fc33c50a996a1f8aa'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the original package and publish v1.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TARGET: 4189e23e8fcd946ed317b22fc33c50a996a1f8aa
+        run: |
+          set -euo pipefail
+          file=ICS2_Multiplayer_1.0.zip
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/downloads/$file?ref=$TARGET" > "$file"
+          echo "8255de67de2b0e3435aea087f90ebe2b28467008dae71d1a3cd6238c1c7a211a  $file" | sha256sum --check
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/docs/RELEASE_NOTES.md?ref=$TARGET" > notes.md
+          sed -i -e '1d' -e "s|(\.\./BOOSTY.md)|(https://github.com/$GH_REPO/blob/main/BOOSTY.md)|g" -e "s|(\.\./README.md)|(https://github.com/$GH_REPO/blob/main/README.md)|g" -e "s|(README.ru.md)|(https://github.com/$GH_REPO/blob/main/docs/README.ru.md)|g" -e "s|https://github.com/$GH_REPO/raw/main/downloads/|https://github.com/$GH_REPO/releases/download/v1.0/|g" notes.md
+          gh release create v1.0 "$file" --target "$TARGET" --title 'ICS2 Multiplayer 1.0' --notes-file notes.md --latest
