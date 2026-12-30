@@ -1,20 +1,32 @@
-# ICS2 Multiplayer — Español
+<p align="center">
+  <img src="../.github/assets/cafe.webp" width="100%" alt="ICS2 Multiplayer — Internet Cafe Simulator 2">
+</p>
 
-[English](../README.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · **Español** · [Português (Brasil)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
+<p align="center">
+  <a href="../README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <strong>Español</strong> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="README.zh-CN.md">简体中文</a>
+</p>
 
-**Mod cooperativo en línea para dos jugadores de Internet Cafe Simulator 2.** Dirige el mismo cibercafé con un amigo: monta ordenadores, atiende a los clientes, compra equipo, cocina y explora la ciudad. Los dos comparten una caja y un mundo cuyo progreso guarda el anfitrión.
+<p align="center">
+  Gestionen juntos un cibercafé en <strong>Internet Cafe Simulator 2</strong> con una caja compartida.<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0"><strong>1.0 Public Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases">BepInEx 5</a>
+</p>
 
-[Descargas / Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [Informar de un error](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) · [Notas de 1.0](RELEASE_NOTES.md)
+<p align="center">
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip"><img width="31%" src="../.github/assets/download-es.svg" alt="Descargar ICS2_Multiplayer_1.0.zip"></a>
+  <a href="#instalación-y-conexión"><img width="31%" src="../.github/assets/play-es.svg" alt="Cómo jugar"></a>
+  <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
+</p>
 
-> **1.0 · DLL 1.0.0 · UDP 27880** — Usad la misma versión en ambos equipos. Haced una copia de seguridad y empezad en una ranura vacía. Los controles del anfitrión pueden bloquearse al volver a entrar después de dormir.
+<p align="center">
+  <a href="#funciones">Funciones</a> · <a href="#controles">Controles</a> · <a href="#partidas-guardadas">Partidas guardadas</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Informar de un error</a> · <a href="RELEASE_NOTES.md">Notas de 1.0</a>
+</p>
 
-[**Descargar ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/raw/main/downloads/ICS2_Multiplayer_1.0.zip) · [Boosty](../BOOSTY.md)
-
-## Desarrolladores
-
-[@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev)
+> [!IMPORTANT]
+> **1.0.0 · UDP 27880** — Usad la misma versión en ambos equipos. Haced una copia de seguridad y empezad en una ranura vacía. Los controles del anfitrión pueden bloquearse al volver a entrar después de dormir. El menú del mod está en ruso.
 
 ## Instalación y conexión
+
+[Descargar · **ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip)
 
 1. Ambos jugadores necesitan Internet Cafe Simulator 2 para Windows (Steam), BepInEx 5 y la misma compilación del mod. Cierra el juego, haz una copia de las partidas cooperativas y retira la DLL anterior de plugins.
 2. Extrae la carpeta BepInEx del archivo del mod en `windows_content`, junto a `Internet Cafe Simulator 2.exe`. Si recibes la DLL suelta, colócala en `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`. Conserva solo una copia.
@@ -95,3 +107,7 @@ Pendientes: sesiones largas con Porthole, retrasos, caída al transportar objeto
 Si no aparece el menú, comprueba BepInEx y la ruta de la DLL. Si falla la conexión, verifica versión, IPv4, puerto, contraseña y red compartida. En [Issues](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) indica versión, roles, red, día, pasos y resultado en ambos jugadores. Antes de reiniciar guarda ambos `BepInEx/LogOutput.log` y el informe F8 `BepInEx/ICS2Coop_RuntimeDump.txt`. Elimina datos personales, direcciones y contraseñas.
 
 Mod comunitario no oficial desarrollado con ayuda de IA (vibe coding). Requiere el juego original y no incluye sus archivos.
+
+## Desarrolladores
+
+[@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev) · [Boosty](../BOOSTY.md)

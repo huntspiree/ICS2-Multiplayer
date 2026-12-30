@@ -1,6 +1,6 @@
-# ICS2 Multiplayer 1.0
+# ICS2 Multiplayer 1.0 · Public Preview
 
-[**Скачать ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/raw/main/downloads/ICS2_Multiplayer_1.0.zip) · [Русское руководство](README.ru.md) · [English guide](../README.md) · [Boosty](../BOOSTY.md)
+[**Скачать ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip) · [Русское руководство](README.ru.md) · [English guide](../README.md) · [Boosty](../BOOSTY.md)
 
 **Два игрока · Windows / Steam · BepInEx 5 · Плагин 1.0.0 · Протокол 19**
 
@@ -27,6 +27,8 @@
 Два экземпляра RC4 проверялись на одном ПК. В 1.0 сохранена игровая логика RC4. Релизную сборку проверили компиляцией и сверкой файлов без повторного запуска. Сессию двух игроков через Porthole пока не проверяли. Подробности в `TESTS_RU.txt` и `PORTHOLE_RU.txt` внутри ZIP.
 
 ## English
+
+[**Download the 1.0 ZIP**](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip) · [Release page](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0) · [Support on Boosty](../BOOSTY.md)
 
 Both players need **1.0.0**. Back up your co-op saves and old DLL, then merge the archive’s `BepInEx` folder into `windows_content`. Keep one copy of the plugin. Start in an empty slot on a trusted network. The host saves the shared world.
 

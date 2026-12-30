@@ -1,20 +1,32 @@
-# ICS2 Multiplayer — Português (Brasil)
+<p align="center">
+  <img src="../.github/assets/cafe.webp" width="100%" alt="ICS2 Multiplayer — Internet Cafe Simulator 2">
+</p>
 
-[English](../README.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Português (Brasil)** · [简体中文](README.zh-CN.md)
+<p align="center">
+  <a href="../README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <strong>Português (BR)</strong> · <a href="README.zh-CN.md">简体中文</a>
+</p>
 
-**Mod cooperativo online para dois jogadores de Internet Cafe Simulator 2.** Administre a mesma lan house com um amigo: monte PCs, atenda clientes, compre equipamentos, prepare pedidos e explore a cidade. Uma caixa compartilhada, um mundo e progresso salvo pelo anfitrião.
+<p align="center">
+  Administrem uma lan house em dupla no <strong>Internet Cafe Simulator 2</strong> com um caixa compartilhado.<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0"><strong>1.0 Public Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases">BepInEx 5</a>
+</p>
 
-[Downloads / Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [Relatar bug](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) · [Notas da 1.0](RELEASE_NOTES.md)
+<p align="center">
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip"><img width="31%" src="../.github/assets/download-pt-BR.svg" alt="Baixar ICS2_Multiplayer_1.0.zip"></a>
+  <a href="#como-instalar-e-jogar"><img width="31%" src="../.github/assets/play-pt-BR.svg" alt="Como jogar"></a>
+  <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
+</p>
 
-> **1.0 · DLL 1.0.0 · UDP 27880** — Usem a mesma versão nos dois PCs. Façam backup e comecem em um slot vazio. Os controles do anfitrião podem travar ao reconectar após dormir.
+<p align="center">
+  <a href="#funcionalidades">Funcionalidades</a> · <a href="#controles">Controles</a> · <a href="#saves">Saves</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Relatar bug</a> · <a href="RELEASE_NOTES.md">Notas da 1.0</a>
+</p>
 
-[**Baixar ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/raw/main/downloads/ICS2_Multiplayer_1.0.zip) · [Boosty](../BOOSTY.md)
-
-## Desenvolvedores
-
-[@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev)
+> [!IMPORTANT]
+> **1.0.0 · UDP 27880** — Usem a mesma versão nos dois PCs. Façam backup e comecem em um slot vazio. Os controles do anfitrião podem travar ao reconectar após dormir. O menu do mod está em russo.
 
 ## Como instalar e jogar
+
+[Baixar · **ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip)
 
 1. Ambos precisam de Internet Cafe Simulator 2 para Windows (Steam), BepInEx 5 e a mesma compilação. Feche o jogo, faça backup dos saves cooperativos e retire a DLL antiga da pasta plugins.
 2. Extraia a pasta BepInEx do arquivo do mod em `windows_content`, ao lado de `Internet Cafe Simulator 2.exe`. Se recebeu uma DLL avulsa, coloque em `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`. Mantenha apenas uma cópia.
@@ -94,3 +106,7 @@ Ainda em testes: sessões longas Porthole, latência, queda ao carregar itens, N
 Menu não aparece? Verifique BepInEx e caminho da DLL. Não conecta? Confirme mesma versão, IPv4, porta, senha e rede compartilhada. Em [Issues](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) informe versão, papéis, rede, dia, passos e resultado de cada jogador. Antes de reiniciar, guarde `BepInEx/LogOutput.log` de ambos e o relatório F8 `BepInEx/ICS2Coop_RuntimeDump.txt`. Remova dados pessoais, endereços e senhas.
 
 Mod comunitário não oficial desenvolvido com auxílio de IA (vibe coding). Exige o jogo base e não inclui seus arquivos.
+
+## Desenvolvedores
+
+[@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev) · [Boosty](../BOOSTY.md)

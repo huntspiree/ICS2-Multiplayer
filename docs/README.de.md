@@ -1,20 +1,32 @@
-# ICS2 Multiplayer — Deutsch
+<p align="center">
+  <img src="../.github/assets/cafe.webp" width="100%" alt="ICS2 Multiplayer — Internet Cafe Simulator 2">
+</p>
 
-[English](../README.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · **Deutsch** · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
+<p align="center">
+  <a href="../README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <strong>Deutsch</strong> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="README.zh-CN.md">简体中文</a>
+</p>
 
-**Ein Online-Koop-Mod für zwei Spieler in Internet Cafe Simulator 2.** Betreibt gemeinsam ein Internetcafé, baut PCs auf, bestellt Ausrüstung, bedient Gäste, kocht und erkundet die Stadt. Ihr teilt euch eine Kasse und dieselbe Welt; der Gastgeber speichert den Fortschritt.
+<p align="center">
+  Betreibt in <strong>Internet Cafe Simulator 2</strong> zu zweit ein Café mit gemeinsamer Kasse.<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0"><strong>1.0 Public Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases">BepInEx 5</a>
+</p>
 
-[Download / Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [Fehler melden](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) · [1.0-Release-Notizen](RELEASE_NOTES.md)
+<p align="center">
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip"><img width="31%" src="../.github/assets/download-en.svg" alt="Download ICS2_Multiplayer_1.0.zip"></a>
+  <a href="#installation-und-start"><img width="31%" src="../.github/assets/play-de.svg" alt="Spielstart"></a>
+  <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
+</p>
 
-> **1.0 · DLL 1.0.0 · UDP 27880** — Beide Spieler brauchen dieselbe Version. Sichert eure Spielstände und startet in einem leeren Slot. Nach dem Schlafen und erneutem Beitritt kann die Steuerung des Hosts blockieren.
+<p align="center">
+  <a href="#funktionen">Funktionen</a> · <a href="#steuerung">Steuerung</a> · <a href="#spielstände">Spielstände</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Fehler melden</a> · <a href="RELEASE_NOTES.md">1.0-Release-Notizen</a>
+</p>
 
-[**Herunterladen ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/raw/main/downloads/ICS2_Multiplayer_1.0.zip) · [Boosty](../BOOSTY.md)
-
-## Entwickler
-
-[@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev)
+> [!IMPORTANT]
+> **1.0.0 · UDP 27880** — Beide Spieler brauchen dieselbe Version. Sichert eure Spielstände und startet in einem leeren Slot. Nach dem Schlafen und erneutem Beitritt kann die Steuerung des Hosts blockieren. Das Mod-Menü ist auf Russisch.
 
 ## Installation und Start
+
+[Download · **ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip)
 
 1. Beide Spieler benötigen Internet Cafe Simulator 2 für Windows (Steam), BepInEx 5 und denselben Mod-Build. Spiel schließen, Koop-Spielstände sichern und alte DLL aus dem plugins-Ordner entfernen.
 2. Den Ordner BepInEx aus dem Mod-Archiv in `windows_content` neben `Internet Cafe Simulator 2.exe` übernehmen. Eine einzelne DLL kommt nach `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`. Nur eine Kopie behalten.
@@ -90,6 +102,10 @@ Noch in Prüfung: lange Porthole-Sitzungen, Lag, Verbindungsabbruch beim Tragen,
 
 ## Hilfe und Fehler
 
-Bei fehlendem Menü BepInEx/DLL-Pfad prüfen; bei Verbindungsfehlern gleiche Version, IPv4, Port, Passwort und gemeinsames Netz prüfen. In [Issues](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) Version, Rollen, Netzwerk, Spieltag, Schritte, erwartetes/tatsächliches Ergebnis beider Spieler melden. Vor Neustart beide `BepInEx/LogOutput.log` und F8-Bericht `BepInEx/ICS2Coop_RuntimeDump.txt` sichern. private Daten, Adressen und Passwörter entfernen.
+Bei fehlendem Menü BepInEx/DLL-Pfad prüfen; bei Verbindungsfehlern gleiche Version, IPv4, Port, Passwort und gemeinsames Netz prüfen. In [Issues](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) Version, Rollen, Netzwerk, Spieltag, Schritte, erwartetes/tatsächliches Ergebnis beider Spieler melden. Vor Neustart beide `BepInEx/LogOutput.log` und F8-Bericht `BepInEx/ICS2Coop_RuntimeDump.txt` sichern. Private Daten, Adressen und Passwörter entfernen.
 
 Inoffizieller, KI-unterstützt entwickelter (Vibe Coding) Community-Mod. Das Basisspiel ist erforderlich; keine Spieldateien enthalten.
+
+## Entwickler
+
+[@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev) · [Boosty](../BOOSTY.md)

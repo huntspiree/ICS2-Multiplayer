@@ -1,20 +1,32 @@
-# ICS2 Multiplayer — Türkçe
+<p align="center">
+  <img src="../.github/assets/cafe.webp" width="100%" alt="ICS2 Multiplayer — Internet Cafe Simulator 2">
+</p>
 
-[English](../README.md) · [Русский](README.ru.md) · **Türkçe** · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
+<p align="center">
+  <a href="../README.md">English</a> · <a href="README.ru.md">Русский</a> · <strong>Türkçe</strong> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="README.zh-CN.md">简体中文</a>
+</p>
 
-**Internet Cafe Simulator 2 için iki kişilik çevrimiçi eşli oyun modu.** Aynı internet kafeyi arkadaşınızla işletin: bilgisayarları kurun, müşterileri karşılayın, malzeme satın alın, yemek hazırlayın ve şehri keşfedin. Kasanız ve dünyanız ortak; ilerleme oda sahibinde saklanır.
+<p align="center">
+  <strong>Internet Cafe Simulator 2</strong> için iki kişilik co-op modu. Bir kafe, ortak kasa.<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0"><strong>1.0 Public Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases">BepInEx 5</a>
+</p>
 
-[İndir / Sürümler](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [Hata bildir](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) · [1.0 sürüm notları](RELEASE_NOTES.md)
+<p align="center">
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip"><img width="31%" src="../.github/assets/download-tr.svg" alt="İndir ICS2_Multiplayer_1.0.zip"></a>
+  <a href="#gereksinimler-ve-kurulum"><img width="31%" src="../.github/assets/play-tr.svg" alt="Nasıl oynanır"></a>
+  <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
+</p>
 
-> **1.0 · DLL 1.0.0 · UDP 27880** — İki oyuncu da aynı sürümü kurmalı. Kayıtları yedekleyip boş bir yuvada başlayın. Uyku ve yeniden bağlantı sonrası oda sahibinin kontrolleri kilitlenebilir.
+<p align="center">
+  <a href="#özellikler">Özellikler</a> · <a href="#kontroller">Kontroller</a> · <a href="#kayıtlar">Kayıtlar</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Hata bildir</a> · <a href="RELEASE_NOTES.md">1.0 sürüm notları</a>
+</p>
 
-[**İndir ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/raw/main/downloads/ICS2_Multiplayer_1.0.zip) · [Boosty](../BOOSTY.md)
-
-## Geliştiriciler
-
-[@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev)
+> [!IMPORTANT]
+> **1.0.0 · UDP 27880** — İki oyuncu da aynı sürümü kurmalı. Kayıtları yedekleyip boş bir yuvada başlayın. Uyku ve yeniden bağlantı sonrası oda sahibinin kontrolleri kilitlenebilir. Oyun içi menü Rusçadır.
 
 ## Gereksinimler ve kurulum
+
+[İndirme · **ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip)
 
 - İki ayrı Windows/Steam Internet Cafe Simulator 2 kurulumu, BepInEx 5, aynı mod sürümü.
 - Oyunu kapatın; güncellemeden önce çok oyunculu kayıtları yedekleyin ve eski DLL'yi plugins klasörü dışına taşıyın.
@@ -98,3 +110,7 @@ Uzun Porthole oturumları, gecikme, eşya taşırken kopma, uzak NPC ve hayvanla
 Menü görünmüyorsa BepInEx ve DLL yolunu; bağlantı olmuyorsa aynı sürüm, IPv4, UDP port, parola ve ortak ağı kontrol edin. [Issues](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) üzerinden sürüm, roller, ağ, oyun günü, adımlar ve her oyuncunun gördüğü sonucu bildirin. Her iki bilgisayardan `BepInEx/LogOutput.log` ve F8 raporu `BepInEx/ICS2Coop_RuntimeDump.txt` ekleyin. Adres, parola ve kişisel bilgileri temizleyin.
 
 ICS2 Multiplayer, yapay zekâ destekli geliştirilmiş (vibe coding) gayriresmî bir topluluk modudur; temel oyun gereklidir ve oyun dosyaları içermez.
+
+## Geliştiriciler
+
+[@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev) · [Boosty](../BOOSTY.md)

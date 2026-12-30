@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="56" viewBox="0 0 212 56" role="img" aria-label="Boosty">
+  <title>Boosty</title>
+  <path fill="#a13a30" d="M8 0h196v4h4v4h4v40h-4v4h-4v4H8v-4H4v-4H0V8h4V4h4z"/>
+  <path fill="#ff804e" d="M8 0h196v4h4v4h4v34h-4v4h-4v4H8v-4H4v-4H0V8h4V4h4z"/>
+  <path fill="#ffb888" d="M8 0h196v3H8zM4 4h4v3H4zM204 4h4v3h-4z"/>
+  <g transform="translate(43 13)" fill="#25142a"><path d="M2 4h2V2h6v2h4V2h6v2h2v2h2v7h-2v2h-2v2h-2v2h-2v2h-2v2h-4v-2H8v-2H6v-2H4v-2H2v-2H0V6h2z"/><path d="M4 6h4v2H6v3H4z" fill="#fff7eb"/></g>
+  <text x="78" y="33" fill="#25142a" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700">Boosty</text>
+</svg>

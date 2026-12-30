@@ -1,20 +1,32 @@
-# ICS2 Multiplayer — 简体中文
+<p align="center">
+  <img src="../.github/assets/cafe.webp" width="100%" alt="ICS2 Multiplayer — Internet Cafe Simulator 2">
+</p>
 
-[English](../README.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · **简体中文**
+<p align="center">
+  <a href="../README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <strong>简体中文</strong>
+</p>
 
-**《Internet Cafe Simulator 2》（网吧模拟器 2）的双人在线合作模组。** 和好友共同经营一家网吧：组装电脑、接待顾客、采购设备、准备食物、探索城市。两人共享资金和游戏世界，由房主保存进度。
+<p align="center">
+  在 <strong>Internet Cafe Simulator 2</strong> 中与好友一起经营网吧，两人共享资金。<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0"><strong>1.0 Public Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases">BepInEx 5</a>
+</p>
 
-[下载 / Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [问题反馈](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) · [1.0 版本说明](RELEASE_NOTES.md)
+<p align="center">
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip"><img width="31%" src="../.github/assets/download-zh-CN.svg" alt="下载模组 ICS2_Multiplayer_1.0.zip"></a>
+  <a href="#安装和联机"><img width="31%" src="../.github/assets/play-zh-CN.svg" alt="如何联机"></a>
+  <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
+</p>
 
-> **1.0 · DLL 1.0.0 · UDP 27880** — 两位玩家须安装相同版本。请先备份联机存档并使用空存档位。睡眠后重新连接可能导致房主无法操作。
+<p align="center">
+  <a href="#功能">功能</a> · <a href="#操作">操作</a> · <a href="#存档">存档</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">问题反馈</a> · <a href="RELEASE_NOTES.md">1.0 版本说明</a>
+</p>
 
-[**下载 ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/raw/main/downloads/ICS2_Multiplayer_1.0.zip) · [Boosty](../BOOSTY.md)
-
-## 开发者
-
-[@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev)
+> [!IMPORTANT]
+> **1.0.0 · UDP 27880** — 两位玩家须安装相同版本。请先备份联机存档并使用空存档位。睡眠后重新连接可能导致房主无法操作。 模组菜单为俄语。
 
 ## 安装和联机
+
+[下载 · **ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip)
 
 1. 两位玩家均需拥有 Windows（Steam）版游戏、BepInEx 5 和相同版本的模组。关闭游戏，备份联机存档，将旧 DLL 移出 plugins 文件夹。
 2. 如果获得模组压缩包，将其中的 BepInEx 文件夹合并至 `windows_content`（与 `Internet Cafe Simulator 2.exe` 同级）。如果仅获得 DLL，请放在 `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`。只保留一份插件。
@@ -95,3 +107,7 @@
 若多人菜单未出现，检查 BepInEx 与 DLL 路径；若连接失败，确认双方版本、房主 IPv4、端口、密码及共享网络。在 [Issues](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) 中提供版本、房主/访客身份、网络方式、游戏日期、复现步骤及双方看到的结果。重新启动前保存两台电脑的 `BepInEx/LogOutput.log`，在 F8 保存 `BepInEx/ICS2Coop_RuntimeDump.txt`。公开前删除个人资料、网络地址与密码。
 
 本模组为使用 AI 辅助开发（vibe coding）的非官方社区项目，运行需要原版游戏，不包含原版游戏文件。
+
+## 开发者
+
+[@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev) · [Boosty](../BOOSTY.md)
