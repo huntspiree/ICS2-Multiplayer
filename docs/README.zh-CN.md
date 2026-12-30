@@ -10,7 +10,7 @@
 
 ## 开发者
 
-[@huntspiree](https://github.com/huntspiree) · [@rostislav56565](https://github.com/rostislav56565)
+[@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev)
 
 ## 安装和联机
 
