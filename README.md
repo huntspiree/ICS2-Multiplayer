@@ -28,7 +28,7 @@
 > [!IMPORTANT]
 > **1.0 · DLL 1.0.0 · UDP 27880** — Both players need the same version. Back up your co-op saves and start in an empty slot. Host controls may lock after sleep and rejoining. The mod UI is in Russian.
 
-[**Download ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/raw/main/downloads/ICS2_Multiplayer_1.0.zip) · [Boosty](BOOSTY.md)
+[Boosty](BOOSTY.md)
 
 ## Developers
 
