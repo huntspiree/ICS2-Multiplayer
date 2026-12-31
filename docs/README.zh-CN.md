@@ -8,9 +8,9 @@
 
 # ICS2 Multiplayer 1.1 Preview
 
-**1.1 Preview 已构建；发布压缩包仍待上传。**
+**[下载 1.1 ZIP](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip)**
 
-[Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
+[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
 
 免费、非官方的双人社区模组。两位玩家都需要各自的 Internet Cafe Simulator 2 Steam 正版授权、在线 Steam 客户端和相同的模组版本 **1.1.0.4**。菜单为俄语。更新前请备份存档并使用空的联机存档位。
 

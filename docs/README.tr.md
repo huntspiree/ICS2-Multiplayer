@@ -8,9 +8,9 @@
 
 # ICS2 Multiplayer 1.1 Preview
 
-**1.1 Preview derlendi; sürüm dosyasının yayımlanması bekleniyor.**
+**[1.1 ZIP dosyasını indir](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip)**
 
-[Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
+[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
 
 İki kişilik, ücretsiz ve resmî olmayan topluluk modu. Her oyuncunun kendi Steam lisansı, çevrimiçi Steam istemcisi ve aynı **1.1.0.4** sürümü olmalıdır. Menü Rusçadır. Kayıtları yedekleyin ve boş bir ortak oyun yuvası seçin.
 

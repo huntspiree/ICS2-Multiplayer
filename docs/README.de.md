@@ -8,9 +8,9 @@
 
 # ICS2 Multiplayer 1.1 Preview
 
-**1.1 Preview ist fertig gebaut; der Release-Upload steht noch aus.**
+**[1.1 ZIP herunterladen](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip)**
 
-[Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
+[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
 
 Kostenloses, inoffizielles Community-Projekt für zwei Spieler. Beide benötigen eine eigene Steam-Lizenz für Internet Cafe Simulator 2, Steam im Onlinemodus und dieselbe Version **1.1.0.4**. Die Menüs sind auf Russisch. Vor dem Update Spielstände sichern und einen leeren Koop-Slot verwenden.
 

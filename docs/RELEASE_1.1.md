@@ -1,6 +1,6 @@
 # ICS2 Multiplayer 1.1 Preview
 
-**Release upload pending. / Публикация архива ожидается.**
+**[Download 1.1 ZIP / Скачать 1.1 ZIP](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip)** · [Release / Релиз](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1)
 
 Free unofficial two-player community mod by [huntspiree](https://github.com/huntspiree) and [furikDev](https://github.com/furikDev). Both players need legitimate Steam copies of Internet Cafe Simulator 2, Steam online, Windows x64, [BepInEx 5.4.23.6 x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) and this same plugin build **1.1.0.4** (IC2C 19). Earlier LAB and 1.0 builds are incompatible.
 
