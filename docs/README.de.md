@@ -6,42 +6,28 @@
   <a href="../README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <strong>Deutsch</strong> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-<p align="center">
-  Betreibt in <strong>Internet Cafe Simulator 2</strong> zu zweit ein Café mit gemeinsamer Kasse.<br>
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0"><strong>1.0 Public Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases">BepInEx 5</a>
-</p>
+# ICS2 Multiplayer 1.1 Preview
 
-<p align="center">
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip"><img width="31%" src="../.github/assets/download-en.svg" alt="Download ICS2_Multiplayer_1.0.zip"></a>
-  <a href="#installation-und-start"><img width="31%" src="../.github/assets/play-de.svg" alt="Spielstart"></a>
-  <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
-</p>
+**1.1 Preview ist fertig gebaut; der Release-Upload steht noch aus.**
 
-<p align="center">
-  <a href="#funktionen">Funktionen</a> · <a href="#steuerung">Steuerung</a> · <a href="#spielstände">Spielstände</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Fehler melden</a> · <a href="RELEASE_NOTES.md">1.0-Release-Notizen</a>
-</p>
+[Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
 
-> [!IMPORTANT]
-> **1.0.0 · UDP 27880** — Beide Spieler brauchen dieselbe Version. Sichert eure Spielstände und startet in einem leeren Slot. Nach dem Schlafen und erneutem Beitritt kann die Steuerung des Hosts blockieren. Das Mod-Menü ist auf Russisch.
+Kostenloses, inoffizielles Community-Projekt für zwei Spieler. Beide benötigen eine eigene Steam-Lizenz für Internet Cafe Simulator 2, Steam im Onlinemodus und dieselbe Version **1.1.0.4**. Die Menüs sind auf Russisch. Vor dem Update Spielstände sichern und einen leeren Koop-Slot verwenden.
 
 ## Installation und Start
 
-[Download · **ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip)
-
-1. Beide Spieler benötigen Internet Cafe Simulator 2 für Windows (Steam), BepInEx 5 und denselben Mod-Build. Spiel schließen, Koop-Spielstände sichern und alte DLL aus dem plugins-Ordner entfernen.
-2. Den Ordner BepInEx aus dem Mod-Archiv in `windows_content` neben `Internet Cafe Simulator 2.exe` übernehmen. Eine einzelne DLL kommt nach `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`. Nur eine Kopie behalten.
-3. **Host:** «Сетевая игра» (Mehrspieler) → «Создать комнату» (Raum erstellen). Spielstand, Charakter, Spitznamen, Port, optional Passwort, PvP und Kollisionen einstellen. «Открыть комнату» (Raum öffnen) wählen und die Welt einrichten.
-4. **Gast:** «Сетевая игра» → «Подключиться» (Verbinden). IPv4-Adresse des Hosts, denselben Port und ggf. Passwort eingeben. Charakter wählen und «Войти в кафе хоста» anklicken. Kein eigener Café-Spielstand nötig.
-5. Vor dem Beenden Gegenstände ablegen, gemeinsam schlafen und Tageswechsel sowie Speicherung abwarten.
-
-**Netzwerk:** Standardport `27880/UDP`. Im LAN die lokale IPv4 des Hosts nutzen; bei Porthole die IPv4 des Hosts im gemeinsamen virtuellen Netzwerk. `127.0.0.1` gilt nur für zwei Prozesse auf demselben PC. Der Mod richtet Porthole nicht selbst ein und verschlüsselt den Verkehr nicht. Nur in vertrauenswürdigen Netzen spielen; Port nicht öffentlich freigeben.
+1. Auf beiden PCs das Spiel über Steam starten und schließen. [BepInEx 5.4.23.6 für Windows x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) in `windows_content` neben die EXE entpacken. Bis zum Menü starten und das Spiel schließen.
+2. Alte Plugin-Kopien aus dem Pluginverzeichnis verschieben. Den Ordner `BepInEx` aus dem Mod-ZIP mit dem Spielordner zusammenführen. Nur eine Datei `BepInEx/plugins/ICS2Coop/ICS2Coop.dll` behalten.
+3. **Сетевая игра → Steam / 2** wählen. Der Host wählt **Создать комнату**, einen freien Slot und ein Passwort. **Друзья** ist die Voreinstellung für Steam-Freunde. Mit **Открыть комнату** starten und über **Esc → Сетевая игра → Копировать код комнаты** den Code kopieren. Code und Passwort privat mitteilen.
+4. Der Gast wählt **Подключиться**, gibt Code und Passwort ein und klickt auf **Войти в кафе хоста**. Für eine öffentliche Lobby wählt der Host vorher **Публичная** und einen Namen ohne Passwort. Der Gast öffnet **Список комнат Steam → Обновить**, gibt das Passwort ein und wählt **Войти**.
+5. Alternativ wählen beide manuell UDP / Porthole im selben vertrauenswürdigen Netz. IPv4 des Hosts und UDP-Port 27880 verwenden. UDP ist unverschlüsselt. F8 öffnet das Netzwerkmenü auch im Spiel.
 
 ## Funktionen
 
-Für folgende Mechaniken enthält 1.0 Netzwerklogik. Einzelne Aktionen führt nur der Host aus; nicht alle Szenarien sind vollständig getestet.
+Für folgende Mechaniken enthält 1.1 Netzwerklogik. Einzelne Aktionen führt nur der Host aus; nicht alle Szenarien sind vollständig getestet.
 
 ### Raum und Spieler
-- Direktverbindung, optionales Passwort, Port, Protokollprüfung, Verbindungs-/Ping-/Teilnehmeranzeige, Verbindungsverlustwarnung und ein automatischer Wiederverbindungsversuch.
+- **UDP** · Direktverbindung, optionales Passwort, Port, Protokollprüfung, Verbindungs-/Ping-/Teilnehmeranzeige, Verbindungsverlustwarnung und ein automatischer Wiederverbindungsversuch.
 - Host-Welt mit temporärer Gastkopie im Arbeitsspeicher; Gast kann gehen, Host kann Raum schließen. Gemeinsame Pause durch Host, Gastmenü ohne Weltpause.
 - Spitznamen, 12 Charaktere mit 3D-Vorschau, gespeicherte Auswahl, Modellwechsel im Spiel. Blickrichtung, Laufen, Ducken, Schläge, Gesten, gehaltene Gegenstände und Aufzugposition; Name bei verdeckter Sicht unsichtbar.
 - Optionale Spielerkollision und PvP, individuelle Gesundheit, Trefferreaktion, K. o., Erholung und NPC-Interaktionen; gemeinsames Schlafen mit Bereitschaft beider Spieler.
@@ -96,15 +82,9 @@ Drei separate Koop-Slots beim Host; neue Welt, bestehende Welt oder eine getrenn
 
 ## Teststand und Grenzen
 
-Projektaufzeichnungen zu zwei lokalen Spielprozessen: letzter Maus-Kauf gleichzeitig → ein Gegenstand und $152 Abbuchung; vier gleiche Catch Up nach erneutem Eintritt an gleichen Orten; Stromausfall unterbrach Sitzungen; nach Schlaf/Neustart stimmten Tag, Geld und 35 Gegenstände überein; später 37 Gegenstände, $14.736 und 125 Warenpositionen; nach 19 Sekunden simuliertem Verbindungsverlust automatische Rückkehr; bei erzwungenem Rennende einmalige Auszahlung; beim Schließen freie Maus im Hauptmenü. Kaufprüfung mit E-Eingabe, sonst überwiegend Testcode.
+Spieler bestätigten den Beitritt per Code in LAB3. In 1.1 wurden Filter, Menülogik, lokale UDP-Kommunikation und Käufe an simulierten Regalen getestet. Die Lobbyliste, die Abbuchung pro Artikel und die Handhaltung bei Mopp und Thermometer brauchen noch einen Test auf zwei PCs. Einladungen im Overlay können fehlschlagen. Nach Schlaf und erneutem Beitritt kann der Host die Steuerung verlieren.
 
-Noch in Prüfung: lange Porthole-Sitzungen, Lag, Verbindungsabbruch beim Tragen, entfernte NPCs/Tiere, manuelles Auspacken identischer Automaten, natürliches Rennende, Haustür nach K. o., Animation und Audio. Zusammenhang beobachteter Unity-Licht-/Objektfehler mit dem Mod ungeklärt. Keine Steam-Spielersuche, Vier-Spieler-Räume oder Konkurrenzmodus.
-
-## Hilfe und Fehler
-
-Bei fehlendem Menü BepInEx/DLL-Pfad prüfen; bei Verbindungsfehlern gleiche Version, IPv4, Port, Passwort und gemeinsames Netz prüfen. In [Issues](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) Version, Rollen, Netzwerk, Spieltag, Schritte, erwartetes/tatsächliches Ergebnis beider Spieler melden. Vor Neustart beide `BepInEx/LogOutput.log` und F8-Bericht `BepInEx/ICS2Coop_RuntimeDump.txt` sichern. Private Daten, Adressen und Passwörter entfernen.
-
-Inoffizieller, KI-unterstützt entwickelter (Vibe Coding) Community-Mod. Das Basisspiel ist erforderlich; keine Spieldateien enthalten.
+[Fehler melden](https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md) · [GitHub Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases)
 
 ## Entwickler
 

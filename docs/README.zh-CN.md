@@ -6,42 +6,28 @@
   <a href="../README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <strong>简体中文</strong>
 </p>
 
-<p align="center">
-  在 <strong>Internet Cafe Simulator 2</strong> 中与好友一起经营网吧，两人共享资金。<br>
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0"><strong>1.0 Public Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases">BepInEx 5</a>
-</p>
+# ICS2 Multiplayer 1.1 Preview
 
-<p align="center">
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip"><img width="31%" src="../.github/assets/download-zh-CN.svg" alt="下载模组 ICS2_Multiplayer_1.0.zip"></a>
-  <a href="#安装和联机"><img width="31%" src="../.github/assets/play-zh-CN.svg" alt="如何联机"></a>
-  <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
-</p>
+**1.1 Preview 已构建；发布压缩包仍待上传。**
 
-<p align="center">
-  <a href="#功能">功能</a> · <a href="#操作">操作</a> · <a href="#存档">存档</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">问题反馈</a> · <a href="RELEASE_NOTES.md">1.0 版本说明</a>
-</p>
+[Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
 
-> [!IMPORTANT]
-> **1.0.0 · UDP 27880** — 两位玩家须安装相同版本。请先备份联机存档并使用空存档位。睡眠后重新连接可能导致房主无法操作。 模组菜单为俄语。
+免费、非官方的双人社区模组。两位玩家都需要各自的 Internet Cafe Simulator 2 Steam 正版授权、在线 Steam 客户端和相同的模组版本 **1.1.0.4**。菜单为俄语。更新前请备份存档并使用空的联机存档位。
 
 ## 安装和联机
 
-[下载 · **ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip)
-
-1. 两位玩家均需拥有 Windows（Steam）版游戏、BepInEx 5 和相同版本的模组。关闭游戏，备份联机存档，将旧 DLL 移出 plugins 文件夹。
-2. 如果获得模组压缩包，将其中的 BepInEx 文件夹合并至 `windows_content`（与 `Internet Cafe Simulator 2.exe` 同级）。如果仅获得 DLL，请放在 `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`。只保留一份插件。
-3. **房主：**主菜单选择 «Сетевая игра»（多人游戏）→ «Создать комнату»（创建房间），选择存档槽和角色、昵称、端口，以及可选的密码、PvP 和碰撞设置；点击 «Открыть комнату»（打开房间），完成世界初始化。
-4. **访客：**«Сетевая игра» → «Подключиться»（连接）。输入房主 IPv4 地址、相同端口及密码（如有）。选择角色后点击 «Войти в кафе хоста»（进入房主网吧）。无需加载自己的网吧。
-5. 退出前放下手中的物品，两人共同睡觉，等待日期切换和存档完成。
-
-**网络：**默认端口 `27880/UDP`。局域网使用房主的局域网 IPv4 地址；Porthole 等共享虚拟网络使用房主在该网络中的 IPv4 地址。`127.0.0.1` 仅适用于一台电脑上的两个游戏进程。模组不会自动设置 Porthole，也不加密网络流量。请使用可信网络，不要向公网开放端口。
+1. 在两台电脑上通过 Steam 启动一次游戏并退出。把 [BepInEx 5.4.23.6 Windows x64 版](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) 解压到游戏主程序所在的 `windows_content` 文件夹。启动到主菜单后退出。
+2. 将旧版模组移出插件目录。合并压缩包和游戏中的 `BepInEx` 文件夹。只保留一份 `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`。
+3. 选择 **Сетевая игра → Steam / 2**。房主点击 **Создать комнату**，选择空存档并设置密码。默认的 **Друзья** 仅限 Steam 好友。点击 **Открыть комнату**，加载后通过 **Esc → Сетевая игра → Копировать код комнаты** 复制房间码，私下发给好友。
+4. 访客选择 **Подключиться**，输入房间码和密码，点击 **Войти в кафе хоста**。要公开房间，房主在创建前选择 **Публичная** 并填写不含密码的名称。访客通过 **Список комнат Steam → Обновить** 刷新列表，输入密码后点击 **Войти**。
+5. 使用 UDP / Porthole 时，双方手动切换模式，在同一个可信网络中使用房主的 IPv4 地址和 UDP 端口 27880。UDP 流量未加密。F8 也能打开联机面板。
 
 ## 功能
 
-以下功能在 1.0 中具有相应网络逻辑。部分操作由房主执行、访客接收结果；并非所有情况均已充分测试。
+以下功能在 1.1 中具有相应网络逻辑。部分操作由房主执行、访客接收结果；并非所有情况均已充分测试。
 
 ### 房间与玩家
-- 创建房间、直接连接、可配置 UDP 端口、可选密码、协议兼容性检查、连接状态/延迟/人数指示、断线提醒和超时后一次自动重连尝试。
+- **UDP** · 创建房间、直接连接、可配置 UDP 端口、可选密码、协议兼容性检查、连接状态/延迟/人数指示、断线提醒和超时后一次自动重连尝试。
 - 房主控制世界，访客获得临时内存副本；可离开房间，房主关闭房间后访客返回主菜单。房主控制共同暂停，访客可以单独打开菜单。
 - 昵称、12 个可选角色及 3D 预览、保存选择和游戏内切换模型；同步视线、移动、蹲下、挥拳、动作、手持物及乘电梯位置；遮挡时隐藏名字。
 - 房主可选开启玩家碰撞和友军伤害（PvP）；独立生命值、受击、击倒与恢复、NPC 交互。
@@ -98,15 +84,9 @@
 
 ## 测试状态与限制
 
-项目测试记录：同一电脑使用两个游戏进程。抢购最后一个鼠标仅获得一件并扣款 $152；四台相同 Catch Up 重连后位置一致；断电时顾客停止使用电脑；睡觉并重启后日期、余额、35 件物品一致；随后重连 37 件物品、$14,736、125 项库存一致；模拟断线 19 秒后自动返回；强制赛马结束仅结算一次；关闭房间后访客返回主菜单且鼠标可用。购买场景使用 E 输入，多数其他场景通过测试代码调用游戏方法。
+玩家已在 LAB3 中验证双人房间码连接。1.1 本地测试覆盖筛选、菜单逻辑、UDP 回环和模拟购物。房间列表、逐件扣款、拖把和测温仪的握持姿势仍需双机实测。Steam 邀请可能无效。睡眠后重新连接可能导致房主无法操作。
 
-仍在测试：双机 Porthole 长时间联机、网络延迟、搬运中断线、相隔较远时 NPC/动物同步、手动拆包和摆放相同街机、自然赛马结束、击倒后家门、手持模型、动画和声音。Unity 照明/对象卸载错误是否与模组有关尚未确定。暂不支持 Steam 匹配、四人房间或网吧竞争模式。
-
-## 故障排查与反馈
-
-若多人菜单未出现，检查 BepInEx 与 DLL 路径；若连接失败，确认双方版本、房主 IPv4、端口、密码及共享网络。在 [Issues](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) 中提供版本、房主/访客身份、网络方式、游戏日期、复现步骤及双方看到的结果。重新启动前保存两台电脑的 `BepInEx/LogOutput.log`，在 F8 保存 `BepInEx/ICS2Coop_RuntimeDump.txt`。公开前删除个人资料、网络地址与密码。
-
-本模组为使用 AI 辅助开发（vibe coding）的非官方社区项目，运行需要原版游戏，不包含原版游戏文件。
+[报告问题](https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md) · [GitHub Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases)
 
 ## 开发者
 

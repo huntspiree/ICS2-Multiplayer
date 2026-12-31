@@ -6,42 +6,28 @@
   <a href="../README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <strong>Português (BR)</strong> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-<p align="center">
-  Administrem uma lan house em dupla no <strong>Internet Cafe Simulator 2</strong> com um caixa compartilhado.<br>
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0"><strong>1.0 Public Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases">BepInEx 5</a>
-</p>
+# ICS2 Multiplayer 1.1 Preview
 
-<p align="center">
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip"><img width="31%" src="../.github/assets/download-pt-BR.svg" alt="Baixar ICS2_Multiplayer_1.0.zip"></a>
-  <a href="#como-instalar-e-jogar"><img width="31%" src="../.github/assets/play-pt-BR.svg" alt="Como jogar"></a>
-  <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
-</p>
+**1.1 Preview já foi compilada; o envio do arquivo ainda está pendente.**
 
-<p align="center">
-  <a href="#funcionalidades">Funcionalidades</a> · <a href="#controles">Controles</a> · <a href="#saves">Saves</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Relatar bug</a> · <a href="RELEASE_NOTES.md">Notas da 1.0</a>
-</p>
+[Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
 
-> [!IMPORTANT]
-> **1.0.0 · UDP 27880** — Usem a mesma versão nos dois PCs. Façam backup e comecem em um slot vazio. Os controles do anfitrião podem travar ao reconectar após dormir. O menu do mod está em russo.
+Projeto gratuito e não oficial da comunidade para duas pessoas. Cada jogador precisa da própria licença de Internet Cafe Simulator 2 no Steam, do Steam online e da mesma versão **1.1.0.4**. O menu está em russo. Faça backup dos saves e use um espaço vazio.
 
 ## Como instalar e jogar
 
-[Baixar · **ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip)
-
-1. Ambos precisam de Internet Cafe Simulator 2 para Windows (Steam), BepInEx 5 e a mesma compilação. Feche o jogo, faça backup dos saves cooperativos e retire a DLL antiga da pasta plugins.
-2. Extraia a pasta BepInEx do arquivo do mod em `windows_content`, ao lado de `Internet Cafe Simulator 2.exe`. Se recebeu uma DLL avulsa, coloque em `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`. Mantenha apenas uma cópia.
-3. **Anfitrião:** «Сетевая игра» (Multijogador) → «Создать комнату» (Criar sala). Escolha slot, personagem, apelido, porta e opcionalmente senha, PvP e colisões. Clique em «Открыть комнату» (Abrir sala) e conclua a configuração do mundo.
-4. **Convidado:** «Сетевая игра» → «Подключиться» (Conectar). Informe o IPv4 do anfitrião, a mesma porta e senha, se houver. Escolha personagem e clique em «Войти в кафе хоста» (Entrar no café do anfitrião). Não é preciso carregar seu próprio café.
-5. Antes de sair, solte os objetos, durmam juntos e aguardem a mudança de dia e o salvamento.
-
-**Rede:** porta padrão `27880/UDP`. Em LAN use o IPv4 local do anfitrião; no Porthole use o IPv4 dele na rede virtual compartilhada. `127.0.0.1` só funciona para dois processos no mesmo PC. O mod não configura Porthole nem criptografa o tráfego. Use redes confiáveis e não exponha a porta à internet pública.
+1. Nos dois PCs, abra o jogo pelo Steam e feche-o. Extraia o [BepInEx 5.4.23.6 para Windows x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) em `windows_content`, ao lado do executável. Inicie o jogo até o menu e saia.
+2. Mova as cópias antigas do mod para fora da pasta de plugins. Mescle a pasta `BepInEx` do ZIP com a do jogo. Mantenha uma única cópia de `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`.
+3. Selecione **Сетевая игра → Steam / 2**. O anfitrião escolhe **Создать комнату**, um espaço vazio e uma senha. **Друзья** restringe o acesso aos amigos do Steam por padrão. Abra com **Открыть комнату** e copie o código em **Esc → Сетевая игра → Копировать код комнаты**. Envie os dados em particular.
+4. O convidado escolhe **Подключиться**, digita o código e a senha e clica em **Войти в кафе хоста**. Para aparecer na lista, o anfitrião escolhe **Публичная** e um nome sem a senha antes de abrir a sala. O convidado usa **Список комнат Steam → Обновить**, digita a senha e clica em **Войти**.
+5. Para UDP / Porthole, ambos mudam de modo manualmente e usam o IPv4 do anfitrião na mesma rede confiável e a porta UDP 27880. O tráfego UDP não é criptografado. F8 também abre o painel.
 
 ## Funcionalidades
 
-1.0 inclui lógica de rede para as mecânicas a seguir. Algumas ações são executadas apenas pelo anfitrião; nem todos os cenários foram testados.
+1.1 inclui lógica de rede para as mecânicas a seguir. Algumas ações são executadas apenas pelo anfitrião; nem todos os cenários foram testados.
 
 ### Sala e jogadores
-- Conexão direta, porta configurável, senha opcional, verificação do protocolo, indicadores de conexão/ping/jogadores, aviso de perda de conexão e uma tentativa automática após timeout.
+- **UDP** · Conexão direta, porta configurável, senha opcional, verificação do protocolo, indicadores de conexão/ping/jogadores, aviso de perda de conexão e uma tentativa automática após timeout.
 - Mundo do anfitrião e cópia temporária na memória do convidado; saída da sala e retorno ao menu, pausa geral pelo anfitrião e menu do convidado sem pausar o mundo.
 - Apelidos e 12 personagens com prévia 3D, seleção salva e troca de modelo no jogo. Direção do olhar, caminhada, agachar, golpes, gestos, itens nas mãos e posição no elevador; nome oculto por obstáculos.
 - Colisão e dano entre jogadores (PvP) opcionais; saúde individual, reação a golpe, nocaute, recuperação e interação com NPC.
@@ -97,15 +83,9 @@ Arquivos `coop-1.save` a `coop-3.save`; abrir slot ocupado atualiza `.save.bak`;
 
 ## Testes e limitações
 
-Segundo os registros do projeto, com dois processos locais: compra simultânea do último mouse → um item e débito de $152; quatro Catch Up mantiveram posições após retorno; falta de luz impediu novos usos; após dormir/reiniciar coincidiram dia, saldo e 35 itens; depois 37 itens, $14.736 e 125 posições de estoque; após 19 s de perda simulada houve reconexão; corrida com final forçado teve um pagamento; fechar sala retornou o convidado ao menu com cursor livre. Compras foram verificadas com E; demais cenários, em grande parte, com código de testes.
+Dois jogadores confirmaram o acesso por código na LAB3. Na 1.1, testamos localmente filtros, lógica de menu, UDP e compras simuladas. A lista, a cobrança por item e a posição do esfregão e do termômetro nas mãos ainda precisam de testes em dois PCs. Convites do Steam podem falhar. O anfitrião pode perder o controle após dormir e reconectar.
 
-Ainda em testes: sessões longas Porthole, latência, queda ao carregar itens, NPCs/animais distantes, desembalagem manual de máquinas idênticas, término natural da corrida, porta após nocaute, animações e áudio. A relação dos erros Unity de iluminação/descarregamento com o mod é desconhecida. Sem matchmaking Steam, salas de quatro pessoas ou competição entre cafés.
-
-## Suporte e bugs
-
-Menu não aparece? Verifique BepInEx e caminho da DLL. Não conecta? Confirme mesma versão, IPv4, porta, senha e rede compartilhada. Em [Issues](https://github.com/huntspiree/ICS2-Multiplayer/issues/new/choose) informe versão, papéis, rede, dia, passos e resultado de cada jogador. Antes de reiniciar, guarde `BepInEx/LogOutput.log` de ambos e o relatório F8 `BepInEx/ICS2Coop_RuntimeDump.txt`. Remova dados pessoais, endereços e senhas.
-
-Mod comunitário não oficial desenvolvido com auxílio de IA (vibe coding). Exige o jogo base e não inclui seus arquivos.
+[Relatar um erro](https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md) · [GitHub Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases)
 
 ## Desenvolvedores
 

@@ -6,60 +6,38 @@
   <strong>English</strong> · <a href="docs/README.ru.md">Русский</a> · <a href="docs/README.tr.md">Türkçe</a> · <a href="docs/README.de.md">Deutsch</a> · <a href="docs/README.es.md">Español</a> · <a href="docs/README.pt-BR.md">Português (BR)</a> · <a href="docs/README.zh-CN.md">简体中文</a>
 </p>
 
-<p align="center">
-  <strong>Internet Cafe Simulator 2</strong> · Unofficial two-player co-op mod<br>
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0"><strong>1.0 Public Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases">BepInEx 5</a>
-</p>
+# ICS2 Multiplayer 1.1 Preview
 
-<p align="center">
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip"><img width="31%" src=".github/assets/download-en.svg" alt="Download ICS2_Multiplayer_1.0.zip"></a>
-  <a href="#quick-start"><img width="31%" src=".github/assets/play-en.svg" alt="How to play"></a>
-  <a href="BOOSTY.md"><img width="31%" src=".github/assets/boosty.svg" alt="Boosty"></a>
-</p>
+**1.1 Preview is built; the release upload is pending.**
 
-<p align="center">
-  <a href="#features">Features</a> · <a href="#controls">Controls</a> · <a href="#saves">Saves</a> · <a href="#troubleshooting">Troubleshooting</a> · <a href="docs/RELEASE_NOTES.md#english">Release notes</a>
-</p>
+[Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases) · [1.1 Preview](docs/RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
 
-> [!IMPORTANT]
-> **Start in an empty co-op slot.** In this preview, the host may lose control after sleeping and rejoining. [Back up your saves](#saves) before updating. The in-game co-op menu is in Russian.
+A free, unofficial two-player community mod by **huntspiree** and **furikDev**. Each player needs a legitimate Steam copy of Internet Cafe Simulator 2 on Windows x64, Steam online and the same plugin **1.1.0.4** (IC2C 19). Earlier LAB and 1.0 builds are incompatible. The menu is in Russian. Game files and the loader are sold or distributed separately.
+
+> Close the game and back up `%USERPROFILE%\AppData\LocalLow\Cheesecake Dev\Internet Cafe Simulator 2\ICS2Multiplayer` if present. Start with an empty co-op slot. The host may lose control after sleep and rejoining.
 
 ## Quick start
 
-### Install on both PCs
+1. Install the game through Steam on both PCs, launch once and exit. Browse local files and open `windows_content`, beside `Internet Cafe Simulator 2.exe`.
+2. For a clean install, extract [BepInEx 5.4.23.6 for Windows x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) there. Launch from Steam to the main menu and exit.
+3. Move older plugin copies outside `BepInEx/plugins`. Merge the ZIP’s `BepInEx` folder into `windows_content`. Keep exactly one `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`. The included source is optional.
+4. Launch from Steam and open **Сетевая игра** (Multiplayer). Switch transport until **Steam / 2** appears, then enter the password. Switching clears the field.
 
-1. Install **Internet Cafe Simulator 2** for Windows from Steam and [BepInEx 5](https://github.com/BepInEx/BepInEx/releases). Close the game and move any old copy of `ICS2Coop.dll` outside the plugins folder.
-2. Both players should download [**ICS2_Multiplayer_1.0.zip**](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip) from the [v1.0 release](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0). Earlier builds, including RC4, cannot join a 1.0 room.
-3. Copy the archive’s **BepInEx** folder into `windows_content`, next to `Internet Cafe Simulator 2.exe`. Merge the folders. You can skip `Source`.
+### Join by code
 
-Check that you have **one** plugin at this path, then launch the game.
+**Host.** Add each other as Steam friends. Choose **Создать комнату**, a name, an empty slot and a unique room password. Leave **Друзья** (friends) selected. Press **Открыть комнату**. Once loaded, use **Esc → Сетевая игра → Копировать код комнаты**. Share the numeric code and password privately, then resume.
 
-```text
-windows_content/BepInEx/plugins/ICS2Coop/ICS2Coop.dll
-```
+**Guest.** From the main menu choose **Сетевая игра → Подключиться → Steam / 2**. Enter the code and password and click **Войти в кафе хоста**. Overlay invites may fail. Ask for the new code if the room was recreated.
 
-### Open the café
+### Find a public room
 
-On both PCs, select **Сетевая игра** (Multiplayer) in the main menu.
+The host can switch **Друзья** to **Публичная** before opening the room. Choose a public title without personal details or passwords. The guest opens **Список комнат Steam**, refreshes with **Обновить**, enters the password and selects **Войти**. Up to 50 matching rooms appear. Steam usually omits full rooms. The mod checks the password after Steam lobby entry, before world access. A failed handshake may require reopening the room. Play with trusted people.
 
-| Host · Player 1 | Guest · Player 2 |
-| --- | --- |
-| Choose **Создать комнату** (Create room). Pick a character, nickname and empty slot. | Choose **Подключиться** (Connect). Leave your own café unloaded. |
-| Set a password and port. Choose whether players can collide or damage each other. | Enter the host’s IPv4 address, UDP port and password. Choose your character. |
-| Click **Открыть комнату** (Open room) and finish setting up the world. | Once the room is open, click **Войти в кафе хоста** (Enter host’s café). |
+### Manual UDP / Porthole
 
-**Connection** · Use the host’s address on your shared LAN or Porthole network. The default port is `27880/UDP`. Traffic is unencrypted. Keep the port private and play on a trusted network.
+Both players switch to UDP and use a trusted LAN or join the same Porthole network separately. Enter the host’s IPv4 on that network, matching UDP port (default 27880) and password if set. UDP traffic is unencrypted. Both players still need Steam online and a license.
 
-**Before leaving** · Put down carried items, sleep together and wait for the next day. Disconnecting does not save the café.
-
-<details>
-<summary>Which address should we use? Can we join through Steam?</summary>
-
-Use the host’s LAN IPv4 when you share a local network. For Porthole, connect both PCs to the same virtual network first, then use the host’s IPv4 in that network. Share connection details privately. The address `127.0.0.1` only works for two instances on a single PC.
-
-There is no Steam matchmaking or server browser. The mod does not configure Porthole for you.
-
-</details>
+**In game.** Use Esc → Сетевая игра for room controls or F8 as a shortcut. Only the host pauses the shared world. Put down items, sleep together and wait for the next day before leaving. Disconnecting does not save the café.
 
 ## Features
 
@@ -78,7 +56,7 @@ The host manages the shared world. Some actions run on the host’s PC and the g
 
 ### Room and connection
 
-- Multiplayer menu, room creation and direct joining without a mandatory room key.
+- Steam rooms require a password. Hosts choose friends-only or public access.
 - The host runs the world. The guest receives a temporary copy in memory.
 - Custom UDP port, optional password and network-protocol compatibility check.
 - The panel shows connection status, latency and player count. The guest gets one automatic reconnect attempt after a timeout.
@@ -181,74 +159,11 @@ The host has **three separate multiplayer save slots**. Start a new world, load 
 
 ## Testing status
 
-**v1.0 Public Preview** · Plugin `1.0.0` · Protocol `19` · [Release notes](docs/RELEASE_NOTES.md#english) · [RC3 archive](docs/RC3.md)
+Players confirmed Steam code entry in LAB3. Local 1.1 checks cover compilation, menu handlers, room filters, code forwarding, UDP loopback and simulated shelf purchases. A failed item registration now rolls back. The reported sequence of free items after buying a bat did not reproduce under ordinary fixture conditions.
 
-The team tested RC4 gameplay with two game instances on one PC. The 1.0 package was compiled and checked without a new playthrough. Testing on two PCs over Porthole is still pending.
+This build still needs a two-PC playthrough for Steam discovery and joining, shopping, mop and thermometer poses, pickup, placement, throwing, handoff and reconnecting. NPCs may jitter on death. See CHANGELOG.md inside the ZIP for the test plan.
 
-- **After sleeping and rejoining**, the host may lose control. Keep a backup from before the session.
-- **Elevators and carried items** need more testing. An elevator may ignore a guest’s command, and a carried chair’s network ID can change after rejoining.
-
-<details>
-<summary>Earlier test results and remaining checks</summary>
-
-### Earlier local tests (pre-release builds)
-
-Two game processes ran on one computer using separate test profiles. Purchases in an intermediate build used actual **E** input with automated aiming. Most other scenarios were triggered with test code calling game methods.
-
-| Scenario | Recorded result |
-| --- | --- |
-| Simultaneous purchase of the last mouse | One item and one $152 debit |
-| Four identical Catch Up machines | All four persisted at matching positions after reconnecting |
-| Power off | Customer stopped playing. New sessions blocked until power returned |
-| Sleep and restart both games | Matching day, balance and 35 saved items |
-| Rejoin after further purchases | Matching 37 items, $14,736 and 125 shop stock entries |
-| Simulated 19-second connection loss | Guest rejoined automatically |
-| Two bets on the same horse | Forced finish produced one payout |
-| Host closes room | Guest returned to main menu with visible, free cursor |
-
-### Still being tested / known limitations
-
-- Long sessions across two computers using Porthole, network latency and disconnects while carrying objects.
-- NPC/animal movement when players are far apart.
-- Manual unpacking and placement of identical arcade machines, natural horse-race finish and the home door after knockout.
-- Held-item appearance, animations, camera reactions and audio at different distances.
-- Unity lighting and object-unloading errors were observed. Their relationship to the mod is unconfirmed.
-- No Steam matchmaking, four-player rooms or competitive cafe mode. One cafe economy is shared.
-
-</details>
-
-## Troubleshooting
-
-<details>
-<summary><strong>There’s no multiplayer menu</strong></summary>
-
-Check that BepInEx 5 is installed beside the game executable. Verify the path in [Quick start](#quick-start), remove duplicate copies of `ICS2Coop.dll` and check `BepInEx/LogOutput.log` after launch.
-
-</details>
-
-<details>
-<summary><strong>The guest cannot join, or the versions differ</strong></summary>
-
-1. Install the same [1.0 ZIP](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.0/ICS2_Multiplayer_1.0.zip) on both PCs, keeping only one copy of the plugin on each.
-2. Confirm that the host opened the room. Check the host’s IPv4 on the shared network, the UDP port and the password.
-3. For Porthole, make sure both players joined the same network. Check that the host’s firewall permits the game on the trusted network.
-
-</details>
-
-<details>
-<summary><strong>Money or items are out of sync</strong></summary>
-
-Pause purchases. After a timeout, wait for the automatic reconnect attempt. Compare both balances and check for an existing order before buying again. Keep the host’s backups and capture both players’ logs before restarting.
-
-</details>
-
-## Report a bug
-
-[**Open a bug report**](https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md) · [Suggest a feature](https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=feature_request.md) · [Two-PC test checklist](docs/README.ru.md#ручной-чек-лист-совместного-теста) (RU)
-
-1. Include the plugin version, connection method, game day, steps and what the host and guest each saw. For a purchase, include the balance before and after.
-2. Before restarting, save both players’ `BepInEx/LogOutput.log`. Use <kbd>F8</kbd> → **Сохранить отчёт** (Save report) to generate `BepInEx/ICS2Coop_RuntimeDump.txt`.
-3. Remove passwords, IP addresses and personal details from logs and screenshots before sharing.
+[Report a bug](https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md) · [GitHub Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases)
 
 ## Developers
 
