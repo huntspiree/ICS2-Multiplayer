@@ -1,0 +1,24 @@
+name: Publish ICS2 Multiplayer 1.2
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-1-2.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'huntspiree/ICS2-Multiplayer' && github.event.before == '647324e00c60a0edaffaa59ee54a6640142b5c2f'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the package and publish v1.2
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          file=ICS2_Multiplayer_1.2.zip
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/downloads/$file?ref=$GITHUB_SHA" > "$file"
+          echo "32b7c3eab9d241c5c6edf2ddb9da3317ac8d279e6767da1028ed01b38534f1e3  $file" | sha256sum --check
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/docs/RELEASE_1.2.md?ref=$GITHUB_SHA" > notes.md
+          gh release create v1.2 "$file" --target "$GITHUB_SHA" --title 'ICS2 Multiplayer 1.2 — Public Preview' --notes-file notes.md --latest
