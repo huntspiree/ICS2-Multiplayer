@@ -6,15 +6,25 @@
   <strong>English</strong> · <a href="docs/README.ru.md">Русский</a> · <a href="docs/README.tr.md">Türkçe</a> · <a href="docs/README.de.md">Deutsch</a> · <a href="docs/README.es.md">Español</a> · <a href="docs/README.pt-BR.md">Português (BR)</a> · <a href="docs/README.zh-CN.md">简体中文</a>
 </p>
 
-# ICS2 Multiplayer 1.1 Preview
+<p align="center">
+  <strong>Internet Cafe Simulator 2</strong> · Unofficial two-player co-op mod<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1"><strong>1.1 Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6">BepInEx 5</a>
+</p>
 
-**[Download 1.1 ZIP](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip)**
+<p align="center">
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip"><img width="31%" src=".github/assets/download-en.svg" alt="Download ICS2_Multiplayer_1.1.zip"></a>
+  <a href="#quick-start"><img width="31%" src=".github/assets/play-en.svg" alt="How to play"></a>
+  <a href="BOOSTY.md"><img width="31%" src=".github/assets/boosty.svg" alt="Boosty"></a>
+</p>
 
-[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](docs/RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
+<p align="center">
+  <a href="#features">Features</a> · <a href="#controls">Controls</a> · <a href="#saves">Saves</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Report a bug</a> · <a href="docs/RELEASE_1.1.md">Release notes</a>
+</p>
+
+> [!IMPORTANT]
+> Close the game and back up `%USERPROFILE%\AppData\LocalLow\Cheesecake Dev\Internet Cafe Simulator 2\ICS2Multiplayer` if present. Start with an empty co-op slot. The host may lose control after sleep and rejoining.
 
 A free, unofficial two-player community mod by **huntspiree** and **furikDev**. Each player needs a legitimate Steam copy of Internet Cafe Simulator 2 on Windows x64, Steam online and the same plugin **1.1.0.4** (IC2C 19). Earlier LAB and 1.0 builds are incompatible. The menu is in Russian. Game files and the loader are sold or distributed separately.
-
-> Close the game and back up `%USERPROFILE%\AppData\LocalLow\Cheesecake Dev\Internet Cafe Simulator 2\ICS2Multiplayer` if present. Start with an empty co-op slot. The host may lose control after sleep and rejoining.
 
 ## Quick start
 
@@ -170,3 +180,5 @@ This build still needs a two-PC playthrough for Steam discovery and joining, sho
 [@huntspiree](https://github.com/huntspiree) and [@furikDev](https://github.com/furikDev) · [Contributors](CONTRIBUTORS.md) · [Support the project on Boosty](BOOSTY.md)
 
 ICS2 Multiplayer is an unofficial, AI-assisted community mod for Internet Cafe Simulator 2. The base game is required and sold separately. The game and its assets belong to their respective owners.
+
+[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](docs/RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)

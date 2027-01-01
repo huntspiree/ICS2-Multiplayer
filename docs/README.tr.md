@@ -6,13 +6,25 @@
   <a href="../README.md">English</a> · <a href="README.ru.md">Русский</a> · <strong>Türkçe</strong> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-# ICS2 Multiplayer 1.1 Preview
+<p align="center">
+  <strong>Internet Cafe Simulator 2</strong> için iki kişilik co-op modu. Bir kafe, ortak kasa.<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1"><strong>1.1 Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6">BepInEx 5</a>
+</p>
 
-**[1.1 ZIP dosyasını indir](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip)**
+<p align="center">
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip"><img width="31%" src="../.github/assets/download-tr.svg" alt="İndir ICS2_Multiplayer_1.1.zip"></a>
+  <a href="#gereksinimler-ve-kurulum"><img width="31%" src="../.github/assets/play-tr.svg" alt="Nasıl oynanır"></a>
+  <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
+</p>
 
-[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
+<p align="center">
+  <a href="#özellikler">Özellikler</a> · <a href="#kontroller">Kontroller</a> · <a href="#kayıtlar">Kayıtlar</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Hata bildir</a> · <a href="RELEASE_1.1.md">1.1 sürüm notları</a>
+</p>
 
-İki kişilik, ücretsiz ve resmî olmayan topluluk modu. Her oyuncunun kendi Steam lisansı, çevrimiçi Steam istemcisi ve aynı **1.1.0.4** sürümü olmalıdır. Menü Rusçadır. Kayıtları yedekleyin ve boş bir ortak oyun yuvası seçin.
+> [!IMPORTANT]
+> Kayıtları yedekleyin ve boş bir ortak oyun yuvası seçin.
+
+İki kişilik, ücretsiz ve resmî olmayan topluluk modu. Her oyuncunun kendi Steam lisansı, çevrimiçi Steam istemcisi ve aynı **1.1.0.4** sürümü olmalıdır. Menü Rusçadır.
 
 ## Gereksinimler ve kurulum
 
@@ -91,3 +103,5 @@ Oyuncular LAB3’te kodla bağlanabildi. 1.1 filtreleri, menü mantığı, yerel
 ## Geliştiriciler
 
 [@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev) · [Boosty](../BOOSTY.md)
+
+[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)

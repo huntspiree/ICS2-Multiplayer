@@ -6,21 +6,33 @@
   <a href="../README.md">English</a> · <strong>Русский</strong> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-# ICS2 Multiplayer 1.1 Preview
+<p align="center">
+  <strong>Internet Cafe Simulator 2</strong> · Неофициальный кооперативный мод на двоих<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1"><strong>1.1 Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6">BepInEx 5</a>
+</p>
 
-**[Скачать 1.1 ZIP](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip)**
+<p align="center">
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip"><img width="31%" src="../.github/assets/download-ru.svg" alt="Скачать ICS2_Multiplayer_1.1.zip"></a>
+  <a href="#быстрый-старт"><img width="31%" src="../.github/assets/play-ru.svg" alt="Как играть"></a>
+  <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
+</p>
 
-[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
+<p align="center">
+  <a href="#все-функции">Возможности</a> · <a href="#управление">Управление</a> · <a href="#сохранения">Сохранения</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Помощь</a> · <a href="RELEASE_1.1.md">Что нового</a>
+</p>
+
+> [!IMPORTANT]
+> **Для проверки выберите пустой сетевой слот.** Перед обновлением закройте игру и отдельно скопируйте папку `%USERPROFILE%\AppData\LocalLow\Cheesecake Dev\Internet Cafe Simulator 2\ICS2Multiplayer`, если она есть. После сна и повторного входа возможна потеря управления у хоста.
 
 Бесплатный неофициальный мод сообщества для двух игроков. Авторы — **huntspiree** и **furikDev**. Обоим нужны собственная лицензия Internet Cafe Simulator 2 в Steam, Windows x64, запущенный Steam в сети и одинаковая версия мода **1.1.0.4** (IC2C 19). Версии 1.0 и LAB несовместимы. Игра и загрузчик в комплект не входят.
 
-> Перед обновлением закройте игру и отдельно скопируйте папку `%USERPROFILE%\AppData\LocalLow\Cheesecake Dev\Internet Cafe Simulator 2\ICS2Multiplayer`, если она есть. Для проверки выберите пустой сетевой слот. После сна и повторного входа возможна потеря управления у хоста.
+## Быстрый старт
 
-## Установка на оба ПК
+### Установка на оба ПК
 
 1. Установите игру через Steam, запустите один раз и закройте. Откройте локальные файлы игры. Рабочая папка — `windows_content` рядом с `Internet Cafe Simulator 2.exe`.
 2. На чистой установке распакуйте [BepInEx 5.4.23.6 для Windows x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) прямо в эту папку. Запустите игру из Steam до меню и выйдите.
-3. При обновлении вынесите старую DLL за пределы `BepInEx/plugins`. Скопируйте папку `BepInEx` из `ICS2_Multiplayer_1.1.zip` в `windows_content` с объединением папок. Должна остаться одна копия по пути `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`. Папка `Source` для игры не нужна.
+3. При обновлении вынесите старую DLL за пределы `BepInEx/plugins`. Скопируйте папку `BepInEx` из [**ICS2_Multiplayer_1.1.zip**](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip) в `windows_content` с объединением папок. Должна остаться одна копия по пути `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`. Папка `Source` для игры не нужна.
 4. Запустите через Steam. Откройте **Сетевая игра**. Нажмите переключатель транспорта до появления **Steam / 2**. После переключения пароль вводится заново.
 
 ## Как играть вдвоём
@@ -178,3 +190,5 @@
 [@huntspiree](https://github.com/huntspiree) и [@furikDev](https://github.com/furikDev) · [Участники проекта](../CONTRIBUTORS.md) · [Поддержать на Boosty](../BOOSTY.md)
 
 ICS2 Multiplayer — неофициальный мод для Internet Cafe Simulator 2, созданный с помощью ИИ. Для запуска нужна установленная игра. Файлы игры в архив не входят.
+
+[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)

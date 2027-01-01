@@ -6,13 +6,25 @@
   <a href="../README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <strong>Português (BR)</strong> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-# ICS2 Multiplayer 1.1 Preview
+<p align="center">
+  Administrem uma lan house em dupla no <strong>Internet Cafe Simulator 2</strong> com um caixa compartilhado.<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1"><strong>1.1 Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6">BepInEx 5</a>
+</p>
 
-**[Baixar ZIP 1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip)**
+<p align="center">
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip"><img width="31%" src="../.github/assets/download-pt-BR.svg" alt="Baixar ICS2_Multiplayer_1.1.zip"></a>
+  <a href="#como-instalar-e-jogar"><img width="31%" src="../.github/assets/play-pt-BR.svg" alt="Como jogar"></a>
+  <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
+</p>
 
-[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
+<p align="center">
+  <a href="#funcionalidades">Funcionalidades</a> · <a href="#controles">Controles</a> · <a href="#saves">Saves</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Relatar bug</a> · <a href="RELEASE_1.1.md">Notas da 1.1</a>
+</p>
 
-Projeto gratuito e não oficial da comunidade para duas pessoas. Cada jogador precisa da própria licença de Internet Cafe Simulator 2 no Steam, do Steam online e da mesma versão **1.1.0.4**. O menu está em russo. Faça backup dos saves e use um espaço vazio.
+> [!IMPORTANT]
+> Faça backup dos saves e use um espaço vazio.
+
+Projeto gratuito e não oficial da comunidade para duas pessoas. Cada jogador precisa da própria licença de Internet Cafe Simulator 2 no Steam, do Steam online e da mesma versão **1.1.0.4**. O menu está em russo.
 
 ## Como instalar e jogar
 
@@ -90,3 +102,5 @@ Dois jogadores confirmaram o acesso por código na LAB3. Na 1.1, testamos localm
 ## Desenvolvedores
 
 [@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev) · [Boosty](../BOOSTY.md)
+
+[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)

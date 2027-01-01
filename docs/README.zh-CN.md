@@ -6,13 +6,25 @@
   <a href="../README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <strong>简体中文</strong>
 </p>
 
-# ICS2 Multiplayer 1.1 Preview
+<p align="center">
+  在 <strong>Internet Cafe Simulator 2</strong> 中与好友一起经营网吧，两人共享资金。<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1"><strong>1.1 Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6">BepInEx 5</a>
+</p>
 
-**[下载 1.1 ZIP](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip)**
+<p align="center">
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip"><img width="31%" src="../.github/assets/download-zh-CN.svg" alt="下载模组 ICS2_Multiplayer_1.1.zip"></a>
+  <a href="#安装和联机"><img width="31%" src="../.github/assets/play-zh-CN.svg" alt="如何联机"></a>
+  <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
+</p>
 
-[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
+<p align="center">
+  <a href="#功能">功能</a> · <a href="#操作">操作</a> · <a href="#存档">存档</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">问题反馈</a> · <a href="RELEASE_1.1.md">1.1 版本说明</a>
+</p>
 
-免费、非官方的双人社区模组。两位玩家都需要各自的 Internet Cafe Simulator 2 Steam 正版授权、在线 Steam 客户端和相同的模组版本 **1.1.0.4**。菜单为俄语。更新前请备份存档并使用空的联机存档位。
+> [!IMPORTANT]
+> 更新前请备份存档并使用空的联机存档位。
+
+免费、非官方的双人社区模组。两位玩家都需要各自的 Internet Cafe Simulator 2 Steam 正版授权、在线 Steam 客户端和相同的模组版本 **1.1.0.4**。菜单为俄语。
 
 ## 安装和联机
 
@@ -91,3 +103,5 @@
 ## 开发者
 
 [@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev) · [Boosty](../BOOSTY.md)
+
+[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)

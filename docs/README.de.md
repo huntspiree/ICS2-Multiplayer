@@ -6,13 +6,25 @@
   <a href="../README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <strong>Deutsch</strong> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-# ICS2 Multiplayer 1.1 Preview
+<p align="center">
+  Betreibt in <strong>Internet Cafe Simulator 2</strong> zu zweit ein Café mit gemeinsamer Kasse.<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1"><strong>1.1 Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6">BepInEx 5</a>
+</p>
 
-**[1.1 ZIP herunterladen](https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip)**
+<p align="center">
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip"><img width="31%" src="../.github/assets/download-en.svg" alt="Download ICS2_Multiplayer_1.1.zip"></a>
+  <a href="#installation-und-start"><img width="31%" src="../.github/assets/play-de.svg" alt="Spielstart"></a>
+  <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
+</p>
 
-[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
+<p align="center">
+  <a href="#funktionen">Funktionen</a> · <a href="#steuerung">Steuerung</a> · <a href="#spielstände">Spielstände</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Fehler melden</a> · <a href="RELEASE_1.1.md">1.1-Release-Notizen</a>
+</p>
 
-Kostenloses, inoffizielles Community-Projekt für zwei Spieler. Beide benötigen eine eigene Steam-Lizenz für Internet Cafe Simulator 2, Steam im Onlinemodus und dieselbe Version **1.1.0.4**. Die Menüs sind auf Russisch. Vor dem Update Spielstände sichern und einen leeren Koop-Slot verwenden.
+> [!IMPORTANT]
+> Vor dem Update Spielstände sichern und einen leeren Koop-Slot verwenden.
+
+Kostenloses, inoffizielles Community-Projekt für zwei Spieler. Beide benötigen eine eigene Steam-Lizenz für Internet Cafe Simulator 2, Steam im Onlinemodus und dieselbe Version **1.1.0.4**. Die Menüs sind auf Russisch.
 
 ## Installation und Start
 
@@ -89,3 +101,5 @@ Spieler bestätigten den Beitritt per Code in LAB3. In 1.1 wurden Filter, Menül
 ## Entwickler
 
 [@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev) · [Boosty](../BOOSTY.md)
+
+[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
