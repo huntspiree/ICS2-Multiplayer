@@ -7,42 +7,46 @@
 </p>
 
 <p align="center">
-  Betreibt in <strong>Internet Cafe Simulator 2</strong> zu zweit ein Café mit gemeinsamer Kasse.<br>
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1"><strong>1.1 Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6">BepInEx 5</a>
+  <strong>Internet Cafe Simulator 2</strong> · Bis zu 4 Spieler · Eine gemeinsame Kasse<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.3.4"><strong>1.3.4 Preview</strong></a> · Windows x64 / Steam · <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6">BepInEx 5</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip"><img width="31%" src="../.github/assets/download-en.svg" alt="Download ICS2_Multiplayer_1.1.zip"></a>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.3.4/ICS2_Multiplayer_1.3.4.zip"><img width="31%" src="../.github/assets/download-en.svg" alt="Download ICS2_Multiplayer_1.3.4.zip"></a>
   <a href="#installation-und-start"><img width="31%" src="../.github/assets/play-de.svg" alt="Spielstart"></a>
   <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
 </p>
 
 <p align="center">
-  <a href="#funktionen">Funktionen</a> · <a href="#steuerung">Steuerung</a> · <a href="#spielstände">Spielstände</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Fehler melden</a> · <a href="RELEASE_1.1.md">1.1-Release-Notizen</a>
+  <a href="#funktionen">Funktionen</a> · <a href="#steuerung">Steuerung</a> · <a href="#spielstände">Spielstände</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Fehler melden</a> · <a href="RELEASE_1.3.4.md">1.3.4-Release-Notizen</a>
 </p>
 
 > [!IMPORTANT]
 > Vor dem Update Spielstände sichern und einen leeren Koop-Slot verwenden.
 
-Kostenloses, inoffizielles Community-Projekt für zwei Spieler. Beide benötigen eine eigene Steam-Lizenz für Internet Cafe Simulator 2, Steam im Onlinemodus und dieselbe Version **1.1.0.4**. Die Menüs sind auf Russisch.
+Kostenloses, inoffizielles Community-Projekt für bis zu vier Spieler. Alle benötigen eine eigene Steam-Lizenz für Internet Cafe Simulator 2, Steam im Onlinemodus und dieselbe Version **1.3.4.0**. Die Menüs sind auf Russisch.
+
+### 1.3.4 · Public Preview
+
+Spielt mit bis zu drei Freunden. Baut Grafikkarten ein, schürft gemeinsam BTC und tauscht zum Kurs des Hosts. Licht, erledigte Aufgaben und Büroausbauten werden wiederhergestellt. Der Host prüft den Verkauf von Geräten aus der Hand.
 
 ## Installation und Start
 
-1. Auf beiden PCs das Spiel über Steam starten und schließen. [BepInEx 5.4.23.6 für Windows x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) in `windows_content` neben die EXE entpacken. Bis zum Menü starten und das Spiel schließen.
+1. Auf allen PCs das Spiel über Steam starten und schließen. [BepInEx 5.4.23.6 für Windows x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) in `windows_content` neben die EXE entpacken. Bis zum Menü starten und das Spiel schließen.
 2. Alte Plugin-Kopien aus dem Pluginverzeichnis verschieben. Den Ordner `BepInEx` aus dem Mod-ZIP mit dem Spielordner zusammenführen. Nur eine Datei `BepInEx/plugins/ICS2Coop/ICS2Coop.dll` behalten.
-3. **Сетевая игра → Steam / 2** wählen. Der Host wählt **Создать комнату**, einen freien Slot und ein Passwort. **Друзья** ist die Voreinstellung für Steam-Freunde. Mit **Открыть комнату** starten und über **Esc → Сетевая игра → Копировать код комнаты** den Code kopieren. Code und Passwort privat mitteilen.
+3. **Сетевая игра → Steam** wählen. Der Host wählt **Создать комнату**, einen freien Slot und ein Passwort. **Друзья** ist die Voreinstellung für Steam-Freunde. Mit **Открыть комнату** starten und über **Esc → Сетевая игра → Копировать код комнаты** den Code kopieren. Code und Passwort privat mitteilen.
 4. Der Gast wählt **Подключиться**, gibt Code und Passwort ein und klickt auf **Войти в кафе хоста**. Für eine öffentliche Lobby wählt der Host vorher **Публичная** und einen Namen ohne Passwort. Der Gast öffnet **Список комнат Steam → Обновить**, gibt das Passwort ein und wählt **Войти**.
-5. Alternativ wählen beide manuell UDP / Porthole im selben vertrauenswürdigen Netz. IPv4 des Hosts und UDP-Port 27880 verwenden. UDP ist unverschlüsselt. F8 öffnet das Netzwerkmenü auch im Spiel.
+5. Alternativ wählen alle manuell UDP / Porthole im selben vertrauenswürdigen Netz. IPv4 des Hosts und UDP-Port 27880 verwenden. UDP ist unverschlüsselt. F8 öffnet das Netzwerkmenü auch im Spiel.
 
 ## Funktionen
 
-Für folgende Mechaniken enthält 1.1 Netzwerklogik. Einzelne Aktionen führt nur der Host aus; nicht alle Szenarien sind vollständig getestet.
+Für folgende Mechaniken enthält 1.3.4 Netzwerklogik. Einzelne Aktionen führt nur der Host aus; nicht alle Szenarien sind vollständig getestet.
 
 ### Raum und Spieler
 - **UDP** · Direktverbindung, optionales Passwort, Port, Protokollprüfung, Verbindungs-/Ping-/Teilnehmeranzeige, Verbindungsverlustwarnung und ein automatischer Wiederverbindungsversuch.
 - Host-Welt mit temporärer Gastkopie im Arbeitsspeicher; Gast kann gehen, Host kann Raum schließen. Gemeinsame Pause durch Host, Gastmenü ohne Weltpause.
-- Spitznamen, 12 Charaktere mit 3D-Vorschau, gespeicherte Auswahl, Modellwechsel im Spiel. Blickrichtung, Laufen, Ducken, Schläge, Gesten, gehaltene Gegenstände und Aufzugposition; Name bei verdeckter Sicht unsichtbar.
-- Optionale Spielerkollision und PvP, individuelle Gesundheit, Trefferreaktion, K. o., Erholung und NPC-Interaktionen; gemeinsames Schlafen mit Bereitschaft beider Spieler.
+- Spitznamen, Charaktere mit 3D-Vorschau, gespeicherte Auswahl, Modellwechsel im Spiel. Blickrichtung, Laufen, Ducken, Schläge, Gesten, gehaltene Gegenstände und Aufzugposition; Name bei verdeckter Sicht unsichtbar.
+- Optionale Spielerkollision und PvP, individuelle Gesundheit, Trefferreaktion, K. o., Erholung und NPC-Interaktionen; gemeinsames Schlafen mit Bereitschaft aller Spieler.
 
 ### Café, Kasse und Kunden
 - Gemeinsames Guthaben, Käufe und Einnahmen, Host-Bestätigung und IDs für unterstützte Anfragen zur Vermeidung doppelter Ausführung.
@@ -90,16 +94,14 @@ Drei separate Koop-Slots beim Host; neue Welt, bestehende Welt oder eine getrenn
 %USERPROFILE%\AppData\LocalLow\Cheesecake Dev\Internet Cafe Simulator 2\ICS2Multiplayer\
 ```
 
-`coop-1.save` bis `coop-3.save`; beim Öffnen eines belegten Slots wird `.save.bak` aktualisiert. Löschen vor Raumstart behält `.deleted-….bak`. Zur Wiederherstellung Spiel schließen, aktuelle Datei verschieben und Sicherung als `coop-N.save` kopieren. Niemals `save-data.save` damit überschreiben. Beim Rollback beide DLLs und ggf. Host-Sicherung zurücksetzen.
+`coop-1.save` bis `coop-3.save`; beim Öffnen eines belegten Slots wird `.save.bak` aktualisiert. Löschen vor Raumstart behält `.deleted-….bak`. Zur Wiederherstellung Spiel schließen, aktuelle Datei verschieben und Sicherung als `coop-N.save` kopieren. Niemals `save-data.save` damit überschreiben. Beim Rollback alle DLLs und ggf. Host-Sicherung zurücksetzen.
 
 ## Teststand und Grenzen
 
-Spieler bestätigten den Beitritt per Code in LAB3. In 1.1 wurden Filter, Menülogik, lokale UDP-Kommunikation und Käufe an simulierten Regalen getestet. Die Lobbyliste, die Abbuchung pro Artikel und die Handhaltung bei Mopp und Thermometer brauchen noch einen Test auf zwei PCs. Einladungen im Overlay können fehlschlagen. Nach Schlaf und erneutem Beitritt kann der Host die Steuerung verlieren.
-
-[Fehler melden](https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md) · [GitHub Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases)
+Ein Steam-Test mit vier PCs steht noch aus. Verkäufe aus dem Rucksack sind von der neuen Prüfung ausgenommen. Der Spielstand bleibt beim Host. Ein Hostwechsel ist nicht möglich.
 
 ## Entwickler
 
 [@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev) · [Boosty](../BOOSTY.md)
 
-[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
+[v1.3.4](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.3.4) · [v1.2](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.2) · [v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)

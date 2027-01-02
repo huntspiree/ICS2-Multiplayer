@@ -7,37 +7,41 @@
 </p>
 
 <p align="center">
-  <strong>Internet Cafe Simulator 2</strong> · Unofficial two-player co-op mod<br>
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1"><strong>1.1 Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6">BepInEx 5</a>
+  <strong>Internet Cafe Simulator 2</strong> · Up to 4 players · One shared café<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.3.4"><strong>1.3.4 Preview</strong></a> · Windows x64 / Steam · <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6">BepInEx 5</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip"><img width="31%" src=".github/assets/download-en.svg" alt="Download ICS2_Multiplayer_1.1.zip"></a>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.3.4/ICS2_Multiplayer_1.3.4.zip"><img width="31%" src=".github/assets/download-en.svg" alt="Download ICS2_Multiplayer_1.3.4.zip"></a>
   <a href="#quick-start"><img width="31%" src=".github/assets/play-en.svg" alt="How to play"></a>
   <a href="BOOSTY.md"><img width="31%" src=".github/assets/boosty.svg" alt="Boosty"></a>
 </p>
 
 <p align="center">
-  <a href="#features">Features</a> · <a href="#controls">Controls</a> · <a href="#saves">Saves</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Report a bug</a> · <a href="docs/RELEASE_1.1.md">Release notes</a>
+  <a href="#features">Features</a> · <a href="#controls">Controls</a> · <a href="#saves">Saves</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Report a bug</a> · <a href="docs/RELEASE_1.3.4.md">Release notes</a>
 </p>
 
 > [!IMPORTANT]
 > Close the game and back up `%USERPROFILE%\AppData\LocalLow\Cheesecake Dev\Internet Cafe Simulator 2\ICS2Multiplayer` if present. Start with an empty co-op slot. The host may lose control after sleep and rejoining.
 
-A free, unofficial two-player community mod by **huntspiree** and **furikDev**. Each player needs a legitimate Steam copy of Internet Cafe Simulator 2 on Windows x64, Steam online and the same plugin **1.1.0.4** (IC2C 19). Earlier LAB and 1.0 builds are incompatible. The menu is in Russian. Game files and the loader are sold or distributed separately.
+A free, unofficial co-op community mod by **huntspiree** and **furikDev**. Each player needs a legitimate Steam copy of Internet Cafe Simulator 2 on Windows x64, Steam online and the same plugin **1.3.4.0** (IC2C 25). Update every PC before joining. The menu is in Russian. Game files and the loader are sold or distributed separately.
+
+### 1.3.4 · Public Preview
+
+Team up with up to three friends. Share BTC, install GPUs and exchange coins at the host’s rate. The game now restores lights, completed quests and office levels. The host checks sales of old hardware held in hand.
 
 ## Quick start
 
-1. Install the game through Steam on both PCs, launch once and exit. Browse local files and open `windows_content`, beside `Internet Cafe Simulator 2.exe`.
+1. Install the game through Steam on all PCs, launch once and exit. Browse local files and open `windows_content`, beside `Internet Cafe Simulator 2.exe`.
 2. For a clean install, extract [BepInEx 5.4.23.6 for Windows x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) there. Launch from Steam to the main menu and exit.
-3. Move older plugin copies outside `BepInEx/plugins`. Merge the ZIP’s `BepInEx` folder into `windows_content`. Keep exactly one `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`. The included source is optional.
-4. Launch from Steam and open **Сетевая игра** (Multiplayer). Switch transport until **Steam / 2** appears, then enter the password. Switching clears the field.
+3. Move older plugin copies outside `BepInEx/plugins`. Merge the ZIP’s `BepInEx` folder into `windows_content`. Keep exactly one `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`. 
+4. Launch from Steam and open **Сетевая игра** (Multiplayer). Steam is selected by default.
 
 ### Join by code
 
 **Host.** Add each other as Steam friends. Choose **Создать комнату**, a name, an empty slot and a unique room password. Leave **Друзья** (friends) selected. Press **Открыть комнату**. Once loaded, use **Esc → Сетевая игра → Копировать код комнаты**. Share the numeric code and password privately, then resume.
 
-**Guest.** From the main menu choose **Сетевая игра → Подключиться → Steam / 2**. Enter the code and password and click **Войти в кафе хоста**. Overlay invites may fail. Ask for the new code if the room was recreated.
+**Guest.** From the main menu choose **Сетевая игра → Подключиться → Steam**. Enter the code and password and click **Войти в кафе хоста**.  Ask for the new code if the room was recreated.
 
 ### Find a public room
 
@@ -45,7 +49,7 @@ The host can switch **Друзья** to **Публичная** before opening th
 
 ### Manual UDP / Porthole
 
-Both players switch to UDP and use a trusted LAN or join the same Porthole network separately. Enter the host’s IPv4 on that network, matching UDP port (default 27880) and password if set. UDP traffic is unencrypted. Both players still need Steam online and a license.
+All players switch to UDP and use a trusted LAN or join the same Porthole network separately. Enter the host’s IPv4 on that network, matching UDP port (default 27880) and password if set. UDP traffic is unencrypted. All players still need Steam online and a license.
 
 **In game.** Use Esc → Сетевая игра for room controls or F8 as a shortcut. Only the host pauses the shared world. Put down items, sleep together and wait for the next day before leaving. Disconnecting does not save the café.
 
@@ -57,7 +61,7 @@ One of you can keep the café running while the other heads into town for a grap
 | --- | --- |
 | Build PCs, set prices and handle session requests. | Shop for hardware, order online and collect deliveries. |
 | Serve food, collect payments and keep the power on. | Follow quests, play minigames and head home to save. |
-| Hire staff, change the décor and expand the business. | Explore together with a choice of 12 characters. |
+| Hire staff, change the décor and expand the business. | Explore together with a choice of characters. |
 
 <details>
 <summary><strong>Full feature list</strong> · 8 categories, from rooms to minigames</summary>
@@ -75,16 +79,16 @@ The host manages the shared world. Some actions run on the host’s PC and the g
 
 ### Players and interaction
 
-- Nicknames and 12 selectable characters with 3D previews, saved selection and in-game model changes.
+- Nicknames and selectable characters with 3D previews, saved selection and in-game model changes.
 - Visible partner, look direction, walking, crouching, punches, gestures, carried items and elevator-aware positioning.
 - Nicknames are hidden when the other player is obstructed.
 - Optional player collisions and friendly damage (PvP), controlled by the host.
 - Each character has individual health, hit reactions, knockout and recovery. Players can interact with each other and NPCs.
-- A readiness indicator shows when both players agree to sleep and advance the day.
+- A readiness indicator shows when all players agree to sleep and advance the day.
 
 ### Cafe, money and customers
 
-- Both players share a balance. The host authorizes supported transactions and uses request IDs to avoid duplicate charges.
+- All players share a balance. The host authorizes supported transactions and uses request IDs to avoid duplicate charges.
 - Cafe opening and closing, sign, garage door, lights and electrical panel.
 - PC-session requests, duration, extensions, acceptance or refusal, workstation status, assignment and occupancy.
 - Customer payments, payment notifications, tips, and the status/timer of customers leaving without paying.
@@ -148,7 +152,7 @@ All bets and payments are in-game currency only.
 | Key | Action |
 | --- | --- |
 | <kbd>E</kbd> | Contextual game interaction: buy, collect payment, serve food, hand over a disc or place an in-game bet. |
-| <kbd>Esc</kbd> | Standard menu. The host can pause both players. |
+| <kbd>Esc</kbd> | Standard menu. The host can pause all players. |
 | <kbd>F8</kbd> | Co-op panel, diagnostics and leaving the room. |
 
 The F8 panel displays role, connection, ping, cash, NPCs, elevator, orders and furniture movement. It also lets you respond to pending PC-session requests, change character, switch between 3D and basic models, save a diagnostic report or leave.
@@ -165,15 +169,11 @@ The host has **three separate multiplayer save slots**. Start a new world, load 
 - To clear a slot, use Create room, choose the slot, select Delete and confirm before opening the room. The old file is retained with a `.deleted-….bak` suffix.
 - To restore, close the game, move the current slot file aside and copy the desired backup under the original name, `coop-N.save`.
 - Never overwrite the vanilla `save-data.save` with a co-op save.
-- To roll back, both players must restore the same older DLL. If necessary, the host should restore the pre-update multiplayer save folder.
+- To roll back, all players must restore the same older DLL. If necessary, the host should restore the pre-update multiplayer save folder.
 
 ## Testing status
 
-Players confirmed Steam code entry in LAB3. Local 1.1 checks cover compilation, menu handlers, room filters, code forwarding, UDP loopback and simulated shelf purchases. A failed item registration now rolls back. The reported sequence of free items after buying a bat did not reproduce under ordinary fixture conditions.
-
-This build still needs a two-PC playthrough for Steam discovery and joining, shopping, mop and thermometer poses, pickup, placement, throwing, handoff and reconnecting. NPCs may jitter on death. See CHANGELOG.md inside the ZIP for the test plan.
-
-[Report a bug](https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md) · [GitHub Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases)
+A four-PC Steam session still needs verification. Backpack sales are outside the new checks. The host keeps the save and cannot transfer the session to another player.
 
 ## Developers
 
@@ -181,4 +181,4 @@ This build still needs a two-PC playthrough for Steam discovery and joining, sho
 
 ICS2 Multiplayer is an unofficial, AI-assisted community mod for Internet Cafe Simulator 2. The base game is required and sold separately. The game and its assets belong to their respective owners.
 
-[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](docs/RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
+[v1.3.4](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.3.4) · [v1.2](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.2) · [v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)

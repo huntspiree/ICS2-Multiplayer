@@ -7,43 +7,47 @@
 </p>
 
 <p align="center">
-  <strong>Internet Cafe Simulator 2</strong> için iki kişilik co-op modu. Bir kafe, ortak kasa.<br>
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1"><strong>1.1 Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6">BepInEx 5</a>
+  <strong>Internet Cafe Simulator 2</strong> · En fazla 4 oyuncu · Ortak kasa<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.3.4"><strong>1.3.4 Preview</strong></a> · Windows x64 / Steam · <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6">BepInEx 5</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip"><img width="31%" src="../.github/assets/download-tr.svg" alt="İndir ICS2_Multiplayer_1.1.zip"></a>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.3.4/ICS2_Multiplayer_1.3.4.zip"><img width="31%" src="../.github/assets/download-tr.svg" alt="İndir ICS2_Multiplayer_1.3.4.zip"></a>
   <a href="#gereksinimler-ve-kurulum"><img width="31%" src="../.github/assets/play-tr.svg" alt="Nasıl oynanır"></a>
   <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
 </p>
 
 <p align="center">
-  <a href="#özellikler">Özellikler</a> · <a href="#kontroller">Kontroller</a> · <a href="#kayıtlar">Kayıtlar</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Hata bildir</a> · <a href="RELEASE_1.1.md">1.1 sürüm notları</a>
+  <a href="#özellikler">Özellikler</a> · <a href="#kontroller">Kontroller</a> · <a href="#kayıtlar">Kayıtlar</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Hata bildir</a> · <a href="RELEASE_1.3.4.md">1.3.4 sürüm notları</a>
 </p>
 
 > [!IMPORTANT]
 > Kayıtları yedekleyin ve boş bir ortak oyun yuvası seçin.
 
-İki kişilik, ücretsiz ve resmî olmayan topluluk modu. Her oyuncunun kendi Steam lisansı, çevrimiçi Steam istemcisi ve aynı **1.1.0.4** sürümü olmalıdır. Menü Rusçadır.
+Dört kişiye kadar oynanabilen, ücretsiz ve resmî olmayan topluluk modu. Her oyuncunun kendi Steam lisansı, çevrimiçi Steam istemcisi ve aynı **1.3.4.0** sürümü olmalıdır. Menü Rusçadır.
+
+### 1.3.4 · Public Preview
+
+En fazla üç arkadaşınla oyna. Ekran kartı tak, birlikte BTC üret ve kurucu tarafından belirlenen kurdan işlem yap. Işıklar, tamamlanan görevler ve ofis seviyeleri geri yüklenir. Eldeki ekipmanın satışını oda sahibi doğrular.
 
 ## Gereksinimler ve kurulum
 
-1. İki bilgisayarda da Internet Cafe Simulator 2’yi Steam üzerinden açıp kapatın. [Windows x64 için BepInEx 5.4.23.6](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) arşivini çalıştırılabilir dosyanın yanındaki `windows_content` klasörüne çıkarın. Ana menüye gelip oyundan çıkın.
+1. Her bilgisayarda da Internet Cafe Simulator 2’yi Steam üzerinden açıp kapatın. [Windows x64 için BepInEx 5.4.23.6](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) arşivini çalıştırılabilir dosyanın yanındaki `windows_content` klasörüne çıkarın. Ana menüye gelip oyundan çıkın.
 2. Eski eklentileri plugins klasöründen çıkarın. Mod arşivindeki `BepInEx` klasörünü oyundakiyle birleştirin. Yalnızca bir `BepInEx/plugins/ICS2Coop/ICS2Coop.dll` kalsın.
-3. **Сетевая игра → Steam / 2** seçin. Oda sahibi **Создать комнату** ile boş bir yuva seçip şifre belirler. Varsayılan **Друзья** yalnızca Steam arkadaşları içindir. **Открыть комнату** ile odayı açıp **Esc → Сетевая игра → Копировать код комнаты** ile kodu kopyalayın. Kodu ve şifreyi özel olarak paylaşın.
+3. **Сетевая игра → Steam** seçin. Oda sahibi **Создать комнату** ile boş bir yuva seçip şifre belirler. Varsayılan **Друзья** yalnızca Steam arkadaşları içindir. **Открыть комнату** ile odayı açıp **Esc → Сетевая игра → Копировать код комнаты** ile kodu kopyalayın. Kodu ve şifreyi özel olarak paylaşın.
 4. Misafir **Подключиться** ekranında kodu ve şifreyi girip **Войти в кафе хоста** düğmesine basar. Listede görünmek için oda sahibi açılıştan önce **Публичная** seçer ve şifre içermeyen bir ad yazar. Misafir **Список комнат Steam → Обновить** ile listeyi yeniler, şifreyi girip **Войти** seçer.
-5. UDP / Porthole için iki oyuncu da elle mod değiştirir. Aynı güvenilir ağda oda sahibinin IPv4 adresini ve UDP 27880 bağlantı noktasını kullanın. UDP trafiği şifrelenmez. F8 de paneli açar.
+5. UDP / Porthole için tüm oyuncular elle mod değiştirir. Aynı güvenilir ağda oda sahibinin IPv4 adresini ve UDP 27880 bağlantı noktasını kullanın. UDP trafiği şifrelenmez. F8 de paneli açar.
 
 ## Özellikler
 
-Aşağıdaki mekaniklerde 1.1 ağ mantığı bulunur; bazı işlemleri yalnız oda sahibi yürütür. Her senaryo test edilmiş değildir.
+Aşağıdaki mekaniklerde 1.3.4 ağ mantığı bulunur; bazı işlemleri yalnız oda sahibi yürütür. Her senaryo test edilmiş değildir.
 
 ### Oda ve oyuncular
 - **UDP** · Doğrudan bağlantı, isteğe bağlı şifre, özel UDP portu, protokol uyumluluk kontrolü, bağlantı/gecikme/oyuncu sayısı göstergeleri. Zaman aşımında bir otomatik yeniden bağlanma denemesi; oda kapatma ve misafirin menüye dönmesi.
 - Sahibin dünyası, misafirde geçici bellek kopyası. Ortak duraklatmayı sahibi yönetir; misafir dünyayı durdurmadan menüyü açabilir.
-- Takma adlar, 3B önizlemeli 12 karakter, kayıtlı seçim ve oyun içi model değiştirme. Görüş yönü, hareket, çömelme, yumruk, jest, elde taşınan eşya, asansörde konum, engel arkasında gizlenen isim.
+- Takma adlar, 3B önizlemeli karakter, kayıtlı seçim ve oyun içi model değiştirme. Görüş yönü, hareket, çömelme, yumruk, jest, elde taşınan eşya, asansörde konum, engel arkasında gizlenen isim.
 - İsteğe bağlı oyuncu çarpışması ve dost ateşi, ayrı sağlık, darbe tepkisi, nakavt, iyileşme ve NPC etkileşimleri.
-- Ortak uyku ve hazır durumu; günün ilerlemesi için her iki oyuncu onaylar.
+- Ortak uyku ve hazır durumu; günün ilerlemesi için tüm oyuncular onaylar.
 
 ### Kafe ve müşteriler
 - Ortak para, satın alma ve gelir; sahibi işlemleri doğrular, desteklenen istek kimlikleri tekrarlı işlem riskini azaltır.
@@ -92,16 +96,14 @@ Sahip için üç ayrı çok oyunculu yuva, yeni dünya veya tek oyunculu ilerlem
 %USERPROFILE%\AppData\LocalLow\Cheesecake Dev\Internet Cafe Simulator 2\ICS2Multiplayer\
 ```
 
-Dosyalar `coop-1.save`–`coop-3.save`. Dolu yuva açıldığında `.save.bak` güncellenir. Oda açılmadan silme işlemi `.deleted-….bak` kopyasını saklar. Kurtarmak için oyunu kapatın, mevcut dosyayı başka yere alın, yedeği `coop-N.save` adıyla kopyalayın. Tek oyunculu `save-data.save` dosyasına yazmayın. Sürüm geri alırken iki oyuncu da aynı eski DLL'ye, gerekirse sahibi eski kayıt yedeğine dönmeli.
+Dosyalar `coop-1.save`–`coop-3.save`. Dolu yuva açıldığında `.save.bak` güncellenir. Oda açılmadan silme işlemi `.deleted-….bak` kopyasını saklar. Kurtarmak için oyunu kapatın, mevcut dosyayı başka yere alın, yedeği `coop-N.save` adıyla kopyalayın. Tek oyunculu `save-data.save` dosyasına yazmayın. Sürüm geri alırken tüm oyuncular aynı eski DLL'ye, gerekirse sahibi eski kayıt yedeğine dönmeli.
 
 ## Test durumu
 
-Oyuncular LAB3’te kodla bağlanabildi. 1.1 filtreleri, menü mantığı, yerel UDP ve örnek mağaza işlemleri çevrimdışı sınandı. Oda listesi, ürün başına ödeme, paspas ve termometre tutuşu iki bilgisayarda denenmeli. Steam davetleri çalışmayabilir. Uyku ve yeniden bağlantı sonrası oda sahibi kontrolü kaybedebilir.
-
-[Hata bildir](https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md) · [GitHub Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases)
+Steam üzerinden dört bilgisayarla test henüz doğrulanmadı. Yeni kontrol çantadan satışları kapsamıyor. Kayıt oda sahibinde kalır ve oda sahipliği devredilemez.
 
 ## Geliştiriciler
 
 [@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev) · [Boosty](../BOOSTY.md)
 
-[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
+[v1.3.4](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.3.4) · [v1.2](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.2) · [v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)

@@ -7,43 +7,47 @@
 </p>
 
 <p align="center">
-  Administrem uma lan house em dupla no <strong>Internet Cafe Simulator 2</strong> com um caixa compartilhado.<br>
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1"><strong>1.1 Preview</strong></a> · Windows / Steam · <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6">BepInEx 5</a>
+  <strong>Internet Cafe Simulator 2</strong> · Até 4 jogadores · Um caixa compartilhado<br>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.3.4"><strong>1.3.4 Preview</strong></a> · Windows x64 / Steam · <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6">BepInEx 5</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.1/ICS2_Multiplayer_1.1.zip"><img width="31%" src="../.github/assets/download-pt-BR.svg" alt="Baixar ICS2_Multiplayer_1.1.zip"></a>
+  <a href="https://github.com/huntspiree/ICS2-Multiplayer/releases/download/v1.3.4/ICS2_Multiplayer_1.3.4.zip"><img width="31%" src="../.github/assets/download-pt-BR.svg" alt="Baixar ICS2_Multiplayer_1.3.4.zip"></a>
   <a href="#como-instalar-e-jogar"><img width="31%" src="../.github/assets/play-pt-BR.svg" alt="Como jogar"></a>
   <a href="../BOOSTY.md"><img width="31%" src="../.github/assets/boosty.svg" alt="Boosty"></a>
 </p>
 
 <p align="center">
-  <a href="#funcionalidades">Funcionalidades</a> · <a href="#controles">Controles</a> · <a href="#saves">Saves</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Relatar bug</a> · <a href="RELEASE_1.1.md">Notas da 1.1</a>
+  <a href="#funcionalidades">Funcionalidades</a> · <a href="#controles">Controles</a> · <a href="#saves">Saves</a> · <a href="https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md">Relatar bug</a> · <a href="RELEASE_1.3.4.md">Notas da 1.3.4</a>
 </p>
 
 > [!IMPORTANT]
 > Faça backup dos saves e use um espaço vazio.
 
-Projeto gratuito e não oficial da comunidade para duas pessoas. Cada jogador precisa da própria licença de Internet Cafe Simulator 2 no Steam, do Steam online e da mesma versão **1.1.0.4**. O menu está em russo.
+Projeto gratuito e não oficial da comunidade para até quatro pessoas. Cada jogador precisa da própria licença de Internet Cafe Simulator 2 no Steam, do Steam online e da mesma versão **1.3.4.0**. O menu está em russo.
+
+### 1.3.4 · Public Preview
+
+Jogue com até três amigos. Instale placas de vídeo, minere BTC em equipe e use a cotação do anfitrião. Luzes, missões concluídas e níveis dos escritórios são restaurados. O anfitrião valida a venda de equipamentos que você segura na mão.
 
 ## Como instalar e jogar
 
-1. Nos dois PCs, abra o jogo pelo Steam e feche-o. Extraia o [BepInEx 5.4.23.6 para Windows x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) em `windows_content`, ao lado do executável. Inicie o jogo até o menu e saia.
+1. Em cada PC, abra o jogo pelo Steam e feche-o. Extraia o [BepInEx 5.4.23.6 para Windows x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) em `windows_content`, ao lado do executável. Inicie o jogo até o menu e saia.
 2. Mova as cópias antigas do mod para fora da pasta de plugins. Mescle a pasta `BepInEx` do ZIP com a do jogo. Mantenha uma única cópia de `BepInEx/plugins/ICS2Coop/ICS2Coop.dll`.
-3. Selecione **Сетевая игра → Steam / 2**. O anfitrião escolhe **Создать комнату**, um espaço vazio e uma senha. **Друзья** restringe o acesso aos amigos do Steam por padrão. Abra com **Открыть комнату** e copie o código em **Esc → Сетевая игра → Копировать код комнаты**. Envie os dados em particular.
+3. Selecione **Сетевая игра → Steam**. O anfitrião escolhe **Создать комнату**, um espaço vazio e uma senha. **Друзья** restringe o acesso aos amigos do Steam por padrão. Abra com **Открыть комнату** e copie o código em **Esc → Сетевая игра → Копировать код комнаты**. Envie os dados em particular.
 4. O convidado escolhe **Подключиться**, digita o código e a senha e clica em **Войти в кафе хоста**. Para aparecer na lista, o anfitrião escolhe **Публичная** e um nome sem a senha antes de abrir a sala. O convidado usa **Список комнат Steam → Обновить**, digita a senha e clica em **Войти**.
-5. Para UDP / Porthole, ambos mudam de modo manualmente e usam o IPv4 do anfitrião na mesma rede confiável e a porta UDP 27880. O tráfego UDP não é criptografado. F8 também abre o painel.
+5. Para UDP / Porthole, todos mudam de modo manualmente e usam o IPv4 do anfitrião na mesma rede confiável e a porta UDP 27880. O tráfego UDP não é criptografado. F8 também abre o painel.
 
 ## Funcionalidades
 
-1.1 inclui lógica de rede para as mecânicas a seguir. Algumas ações são executadas apenas pelo anfitrião; nem todos os cenários foram testados.
+1.3.4 inclui lógica de rede para as mecânicas a seguir. Algumas ações são executadas apenas pelo anfitrião; nem todos os cenários foram testados.
 
 ### Sala e jogadores
 - **UDP** · Conexão direta, porta configurável, senha opcional, verificação do protocolo, indicadores de conexão/ping/jogadores, aviso de perda de conexão e uma tentativa automática após timeout.
 - Mundo do anfitrião e cópia temporária na memória do convidado; saída da sala e retorno ao menu, pausa geral pelo anfitrião e menu do convidado sem pausar o mundo.
-- Apelidos e 12 personagens com prévia 3D, seleção salva e troca de modelo no jogo. Direção do olhar, caminhada, agachar, golpes, gestos, itens nas mãos e posição no elevador; nome oculto por obstáculos.
+- Apelidos e personagens com prévia 3D, seleção salva e troca de modelo no jogo. Direção do olhar, caminhada, agachar, golpes, gestos, itens nas mãos e posição no elevador; nome oculto por obstáculos.
 - Colisão e dano entre jogadores (PvP) opcionais; saúde individual, reação a golpe, nocaute, recuperação e interação com NPC.
-- Sono em conjunto com indicador de prontidão; os dois confirmam a passagem do dia.
+- Sono em conjunto com indicador de prontidão; todos confirmam a passagem do dia.
 
 ### Café, dinheiro e clientes
 - Saldo compartilhado, compras e ganhos; confirmação do anfitrião, IDs de solicitações compatíveis contra execução repetida.
@@ -91,16 +95,14 @@ Três slots multijogador do anfitrião, separados dos saves individuais. Comece 
 %USERPROFILE%\AppData\LocalLow\Cheesecake Dev\Internet Cafe Simulator 2\ICS2Multiplayer\
 ```
 
-Arquivos `coop-1.save` a `coop-3.save`; abrir slot ocupado atualiza `.save.bak`; excluir antes de abrir a sala preserva `.deleted-….bak`. Para restaurar, feche o jogo, mova o arquivo atual e copie o backup como `coop-N.save`. Não sobrescreva `save-data.save`. Para voltar de versão, ambos devem usar a mesma DLL antiga e o anfitrião restaurar backup se necessário.
+Arquivos `coop-1.save` a `coop-3.save`; abrir slot ocupado atualiza `.save.bak`; excluir antes de abrir a sala preserva `.deleted-….bak`. Para restaurar, feche o jogo, mova o arquivo atual e copie o backup como `coop-N.save`. Não sobrescreva `save-data.save`. Para voltar de versão, todos devem usar a mesma DLL antiga e o anfitrião restaurar backup se necessário.
 
 ## Testes e limitações
 
-Dois jogadores confirmaram o acesso por código na LAB3. Na 1.1, testamos localmente filtros, lógica de menu, UDP e compras simuladas. A lista, a cobrança por item e a posição do esfregão e do termômetro nas mãos ainda precisam de testes em dois PCs. Convites do Steam podem falhar. O anfitrião pode perder o controle após dormir e reconectar.
-
-[Relatar um erro](https://github.com/huntspiree/ICS2-Multiplayer/issues/new?template=bug_report.md) · [GitHub Releases](https://github.com/huntspiree/ICS2-Multiplayer/releases)
+O teste no Steam com quatro PCs ainda está pendente. A nova validação não cobre vendas pela mochila. O mundo fica salvo com o anfitrião e não há migração de anfitrião.
 
 ## Desenvolvedores
 
 [@huntspiree](https://github.com/huntspiree) · [@furikDev](https://github.com/furikDev) · [Boosty](../BOOSTY.md)
 
-[v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [1.1 Preview](RELEASE_1.1.md) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
+[v1.3.4](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.3.4) · [v1.2](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.2) · [v1.1](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.1) · [v1.0](https://github.com/huntspiree/ICS2-Multiplayer/releases/tag/v1.0)
